@@ -19,7 +19,7 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-11-27)
+## Daily Job Report (2026-11-28)
 
 Jobs posted in the last 24 hours matching search criteria.
 
@@ -39,27 +39,19 @@ _No matching jobs found_
 
 All matching jobs found in the past week.
 
-### Japanese Jobs (Remote) (7 results)
+### Japanese Jobs (Remote) (4 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Business Analyst (Japanese Language) | AuraOne Human Data | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=1bab82c60198cf8f) |
-| (Remote) Account Manager for HR Consulting - Japanese | Cinter Career | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=800657e4bfb6ac08) |
-| (Remote) Recruitment Consultant - Japanese | Cinter Career | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=cf304995708d88d3) |
 | JAPANESE - ENGLISH MEDICAL INTERPRETER (WFH - US BASED) | LanguageBridge Solutions | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=92069cb7ecce20b5) |
 | Japanese Bilingual - Business Systems & IT Manager (REMOTE) | TOP Group - Japanese Recruiting Agency | New York City Metropolitan Area | [Apply](https://www.linkedin.com/jobs/view/4494042326) |
 | Tax Staff Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Honolulu, HI, USA | [Apply](https://www.linkedin.com/jobs/view/4494096191) |
 | Tax Director - Chinese-English Bilingual - Remote (San Francisco Bay Area) | Jobgether | San Francisco Bay Area | [Apply](https://www.linkedin.com/jobs/view/4495027128) |
 
-### HR Jobs (Olympia, WA area) (32 results)
+### HR Jobs (Olympia, WA area) (27 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Human Resources Business Partner | State of Washington | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=453ef680b6c0f15c) |
-| Human Resources Coordinator | RAM Mounts | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=66d54bf3b5969f08) |
-| Human Resources Operations Specialist | Mastercraft Electric, Inc. | Pacific, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=3022c1b8394f1444) |
-| TESTING** HUMAN RESOURCES GENERALIST | Seattle Indian Health Board | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=5dddfadaba710647) |
-| HR Coordinator | ABC Legal Services | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=960f0cc304f1764b) |
 | Human Resources Business Partner | Washington State Health Care Authority | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=c1c202c01aaf2ed3) |
 | Human Resources Manager | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4492333548) |
 | HR Generalist | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4492341227) |
