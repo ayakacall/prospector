@@ -27,12 +27,20 @@ Jobs posted in the last 24 hours matching search criteria.
 
 _No matching jobs found_
 
-### HR Jobs (Olympia, WA area) (3 results)
+### HR Jobs (Olympia, WA area) (11 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Principal, HR Business Partner, AWS AMER West Data Centers | Amazon Web Services (AWS) | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4462087828) |
-| Director, HRBP | LiveRamp | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4486901486) |
+| Sr. HR Business Partner, AMXL-USNS | Amazon.com | Spanaway, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=035c222af391a193) |
+| West Regional Manager, HR Business Partner (On-site SEA or PHX) | Swissport | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=b5a1c977c2593461) |
+| Sr. HR Business Partner, AMXL-USNS | Amazon | Spanaway, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4496033263) |
+| Sr. HR Business Partner | Rippling | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4462166938) |
+| People Partner, DC Operations | Fluidstack | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4442627616) |
+| HR Business Partner - Washington Tacoma, Tukwila, Sedro-Woolley, Stanwood | Telecare Corporation | Federal Way, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4462494602) |
+| Global HR Business Partner - Enterprise | Pearson | Olympia, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4495351651) |
+| People Consulting - HR Technology - Workforce Management - ADP Workforce Software - Manager | EY | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4477345434) |
+| People Operations Specialist | Evlo AI | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4495318792) |
+| West Regional Manager, HR Business Partner (On-site SEA or PHX) | Swissport | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4495355082) |
 | HR Business Partner - Ops | UNFI | Centralia, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4482705252) |
 
 ## Last 7 Days
@@ -48,7 +56,7 @@ All matching jobs found in the past week.
 | Tax Staff Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Honolulu, HI, USA | [Apply](https://www.linkedin.com/jobs/view/4494096191) |
 | Tax Director - Chinese-English Bilingual - Remote (San Francisco Bay Area) | Jobgether | San Francisco Bay Area | [Apply](https://www.linkedin.com/jobs/view/4495027128) |
 
-### HR Jobs (Olympia, WA area) (27 results)
+### HR Jobs (Olympia, WA area) (33 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -79,6 +87,12 @@ All matching jobs found in the past week.
 | HR Coordinator – Store Operations (Seattle Area) | Groupe Dynamite | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4477014485) |
 | Human Resources Coordinator | RAM Mounts | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4492841633) |
 | Human Resources Manager | Dubin Law Group | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4493444796) |
+| Sr. HR Business Partner, AMXL-USNS | Amazon.com | Spanaway, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=035c222af391a193) |
+| West Regional Manager, HR Business Partner (On-site SEA or PHX) | Swissport | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=b5a1c977c2593461) |
+| Sr. HR Business Partner, AMXL-USNS | Amazon | Spanaway, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4496033263) |
+| Global HR Business Partner - Enterprise | Pearson | Olympia, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4495351651) |
+| People Operations Specialist | Evlo AI | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4495318792) |
+| West Regional Manager, HR Business Partner (On-site SEA or PHX) | Swissport | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4495355082) |
 
 <!-- DAILY_REPORT_END -->
 
