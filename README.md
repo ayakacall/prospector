@@ -19,7 +19,7 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-11-28)
+## Daily Job Report (2026-11-29)
 
 Jobs posted in the last 24 hours matching search criteria.
 
@@ -56,15 +56,10 @@ All matching jobs found in the past week.
 | Tax Staff Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Honolulu, HI, USA | [Apply](https://www.linkedin.com/jobs/view/4494096191) |
 | Tax Director - Chinese-English Bilingual - Remote (San Francisco Bay Area) | Jobgether | San Francisco Bay Area | [Apply](https://www.linkedin.com/jobs/view/4495027128) |
 
-### HR Jobs (Olympia, WA area) (33 results)
+### HR Jobs (Olympia, WA area) (28 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Human Resources Business Partner | Washington State Health Care Authority | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=c1c202c01aaf2ed3) |
-| Human Resources Manager | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4492333548) |
-| HR Generalist | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4492341227) |
-| HR Coordinator | Crystal Mountain Resort | Enumclaw, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4492322686) |
-| HR Generalist | Evlo AI | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4493114018) |
 | Sr. HR Specialist, Responsive HR, High Touch Support | Amazon.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=8ba011c11b95080a) |
 | Part-Time HR & Payroll Specialist | RealNetworks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=eb4edcc43acb22be) |
 | Sr. HR Specialist, Responsive HR, High Touch Support | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4494403020) |
