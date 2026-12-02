@@ -19,13 +19,15 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-11-30)
+## Daily Job Report (2026-12-02)
 
 Jobs posted in the last 24 hours matching search criteria.
 
-### Japanese Jobs (Remote) (0 results)
+### Japanese Jobs (Remote) (1 results)
 
-_No matching jobs found_
+| Title | Company | Location | Link |
+|-------|---------|----------|------|
+| Bilingual Japanese/English Tax Senior (CPA Firm) (CA/YM) | Activ8 Chicago | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=2aae27c08ea3e329) |
 
 ### HR Jobs (Olympia, WA area) (0 results)
 
@@ -39,16 +41,13 @@ All matching jobs found in the past week.
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Tax Staff Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Honolulu, HI, USA | [Apply](https://www.linkedin.com/jobs/view/4494096191) |
 | Tax Director - Chinese-English Bilingual - Remote (San Francisco Bay Area) | Jobgether | San Francisco Bay Area | [Apply](https://www.linkedin.com/jobs/view/4495027128) |
+| Bilingual Japanese/English Tax Senior (CPA Firm) (CA/YM) | Activ8 Chicago | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=2aae27c08ea3e329) |
 
-### HR Jobs (Olympia, WA area) (31 results)
+### HR Jobs (Olympia, WA area) (28 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Sr. HR Specialist, Responsive HR, High Touch Support | Amazon.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=8ba011c11b95080a) |
-| Part-Time HR & Payroll Specialist | RealNetworks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=eb4edcc43acb22be) |
-| Sr. HR Specialist, Responsive HR, High Touch Support | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4494403020) |
 | Human Resources Labor Relations Analyst 1 | Pierce County Washington | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=584b00e2a110e674) |
 | Human Resources Labor Relations Analyst 2 | Pierce County Washington | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=6794edba84306020) |
 | HR SPECIALIST | The GEO Group, Inc. | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=711c7c359e29db66) |
