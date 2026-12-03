@@ -19,15 +19,13 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-02)
+## Daily Job Report (2026-12-03)
 
 Jobs posted in the last 24 hours matching search criteria.
 
-### Japanese Jobs (Remote) (1 results)
+### Japanese Jobs (Remote) (0 results)
 
-| Title | Company | Location | Link |
-|-------|---------|----------|------|
-| Bilingual Japanese/English Tax Senior (CPA Firm) (CA/YM) | Activ8 Chicago | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=2aae27c08ea3e329) |
+_No matching jobs found_
 
 ### HR Jobs (Olympia, WA area) (12 results)
 
@@ -57,21 +55,10 @@ All matching jobs found in the past week.
 | Tax Director - Chinese-English Bilingual - Remote (San Francisco Bay Area) | Jobgether | San Francisco Bay Area | [Apply](https://www.linkedin.com/jobs/view/4495027128) |
 | Bilingual Japanese/English Tax Senior (CPA Firm) (CA/YM) | Activ8 Chicago | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=2aae27c08ea3e329) |
 
-### HR Jobs (Olympia, WA area) (38 results)
+### HR Jobs (Olympia, WA area) (27 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Human Resources Labor Relations Analyst 1 | Pierce County Washington | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=584b00e2a110e674) |
-| Human Resources Labor Relations Analyst 2 | Pierce County Washington | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=6794edba84306020) |
-| HR SPECIALIST | The GEO Group, Inc. | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=711c7c359e29db66) |
-| Temporarily - Human Resources Generalist | TOTE | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=ffbedcdda5cc4177) |
-| Principal, HR Strategy & Transformation, PXT | Amazon.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=7f893551f6ddd55a) |
-| DISTRICT 3 HR LEADER | Quality Food Centers (QFC) | Renton, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=8bf549ca5eab7794) |
-| Regional HR Manager | NorthStar Memorial Group | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=58267964e220b78f) |
-| HR Director | iPromo | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4493434828) |
-| HR SPECIALIST | The GEO Group, Inc. | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4494751288) |
-| DISTRICT 3 HR LEADER | Quality Food Center | Renton, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4493049970) |
-| Human Resources Assistant | Navy Region Northwest Fleet and Family Readiness (FFR) | Keyport, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4494409878) |
 | HR Training & Development Coordinator | Demgy Pacific | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f10120392e1f4224) |
 | Human Resources Generalist | Quinault Community Health & Quinault Wellness Center | Aberdeen, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=de25f1a845cf6ead) |
 | HR Generalist | LAKEWOOD ACQUISITION LLC | Lakewood, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f44c2181dd823248) |
