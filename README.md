@@ -19,13 +19,16 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-03)
+## Daily Job Report (2026-12-04)
 
 Jobs posted in the last 24 hours matching search criteria.
 
-### Japanese Jobs (Remote) (0 results)
+### Japanese Jobs (Remote) (2 results)
 
-_No matching jobs found_
+| Title | Company | Location | Link |
+|-------|---------|----------|------|
+| Bilingual Game Operations Support [Remote] | Century Games | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=14be9f406aabe952) |
+| Senior Tax Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Honolulu, HI, USA | [Apply](https://www.linkedin.com/jobs/view/4413839641) |
 
 ### HR Jobs (Olympia, WA area) (10 results)
 
@@ -50,21 +53,13 @@ All matching jobs found in the past week.
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Tax Director - Chinese-English Bilingual - Remote (San Francisco Bay Area) | Jobgether | San Francisco Bay Area | [Apply](https://www.linkedin.com/jobs/view/4495027128) |
 | Bilingual Japanese/English Tax Senior (CPA Firm) (CA/YM) | Activ8 Chicago | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=2aae27c08ea3e329) |
+| Bilingual Game Operations Support [Remote] | Century Games | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=14be9f406aabe952) |
 
-### HR Jobs (Olympia, WA area) (33 results)
+### HR Jobs (Olympia, WA area) (25 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| HR Training & Development Coordinator | Demgy Pacific | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f10120392e1f4224) |
-| Human Resources Generalist | Quinault Community Health & Quinault Wellness Center | Aberdeen, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=de25f1a845cf6ead) |
-| HR Generalist | LAKEWOOD ACQUISITION LLC | Lakewood, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f44c2181dd823248) |
-| Human Resources Manager | LHH | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4494990010) |
-| Human Resources Generalist | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4495031382) |
-| HR Coordinator – Store Operations (Seattle Area) | Groupe Dynamite | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4477014485) |
-| Human Resources Coordinator | RAM Mounts | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4492841633) |
-| Human Resources Manager | Dubin Law Group | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4493444796) |
 | Sr. HR Business Partner, AMXL-USNS | Amazon.com | Spanaway, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=035c222af391a193) |
 | West Regional Manager, HR Business Partner (On-site SEA or PHX) | Swissport | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=b5a1c977c2593461) |
 | Sr. HR Business Partner, AMXL-USNS | Amazon | Spanaway, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4496033263) |
