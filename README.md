@@ -30,20 +30,21 @@ Jobs posted in the last 24 hours matching search criteria.
 | Bilingual Game Operations Support [Remote] | Century Games | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=14be9f406aabe952) |
 | Senior Tax Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Honolulu, HI, USA | [Apply](https://www.linkedin.com/jobs/view/4413839641) |
 
-### HR Jobs (Olympia, WA area) (10 results)
+### HR Jobs (Olympia, WA area) (11 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Human Resources Assistant (Ord. Title: Personnel Specialist, Assistant) | City of Seattle | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=c743efafbadb2531) |
-| Human Resources & Financial Operations Specialist | THRIVE Wellness Clinic | Maple Valley, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=3f72940c8c75749f) |
-| Senior Human Resources Business Partner | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4497121901) |
-| Senior Consultant, Oracle HCM Cloud Core HR | Deloitte | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4490310083) |
-| VP of Human Resources | YMCA of Greater Seattle | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4478628083) |
-| HR Business Partner | Rippling | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497624828) |
-| HR Business Partner - Ops | UNFI | Centralia, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4482705252) |
-| Area HR Manager | Primo Brands | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4487869375) |
-| Human Resources (HR) Recruiter | Robert Half | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497647691) |
-| HR, Administration & Office Coordinator (Senior) – PACE America Inc. | PACE Aerospace & IT | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4471929337) |
+| Administrative Assistant 4 - Human Resources | State of Washington | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=031233d4074b2d08) |
+| People Partner III | Uber | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=e1f7981a402a990b) |
+| Sr HR Business Partner, Amazon Ads | Amazon.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=2ffe93f27b2aaff5) |
+| Centralia-Substitute Coordinator/HR Receptionist(District Office) Temporary 2027 | CENTRALIA SCHOOL DISTRICT | Centralia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=37d0c91ef1ea7bbf) |
+| Sr. HR Partner, AWS BeXT HR Partner Team | Amazon Web Services (AWS) | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4495748674) |
+| HR Business Partner, AMZL | Amazon | Bremerton, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4455902624) |
+| Human Resources Generalist - FT | Pioneer Human Services | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4496551203) |
+| People Partner, Immigration | Fluidstack | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4495746958) |
+| HR Manager | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4497342284) |
+| Sr. HR Business Partner | Blue Origin | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4495711762) |
+| Human Resources Manager | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4497339458) |
 
 ## Last 7 Days
 
@@ -56,7 +57,7 @@ All matching jobs found in the past week.
 | Bilingual Japanese/English Tax Senior (CPA Firm) (CA/YM) | Activ8 Chicago | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=2aae27c08ea3e329) |
 | Bilingual Game Operations Support [Remote] | Century Games | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=14be9f406aabe952) |
 
-### HR Jobs (Olympia, WA area) (25 results)
+### HR Jobs (Olympia, WA area) (35 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -85,6 +86,16 @@ All matching jobs found in the past week.
 | Senior Consultant, Oracle HCM Cloud Core HR | Deloitte | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4490310083) |
 | HR Business Partner | Rippling | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497624828) |
 | Human Resources (HR) Recruiter | Robert Half | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497647691) |
+| Administrative Assistant 4 - Human Resources | State of Washington | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=031233d4074b2d08) |
+| People Partner III | Uber | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=e1f7981a402a990b) |
+| Sr HR Business Partner, Amazon Ads | Amazon.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=2ffe93f27b2aaff5) |
+| Centralia-Substitute Coordinator/HR Receptionist(District Office) Temporary 2027 | CENTRALIA SCHOOL DISTRICT | Centralia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=37d0c91ef1ea7bbf) |
+| Sr. HR Partner, AWS BeXT HR Partner Team | Amazon Web Services (AWS) | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4495748674) |
+| Human Resources Generalist - FT | Pioneer Human Services | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4496551203) |
+| People Partner, Immigration | Fluidstack | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4495746958) |
+| HR Manager | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4497342284) |
+| Sr. HR Business Partner | Blue Origin | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4495711762) |
+| Human Resources Manager | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4497339458) |
 
 <!-- DAILY_REPORT_END -->
 
