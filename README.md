@@ -19,16 +19,15 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-04)
+## Daily Job Report (2026-12-05)
 
 Jobs posted in the last 24 hours matching search criteria.
 
-### Japanese Jobs (Remote) (2 results)
+### Japanese Jobs (Remote) (1 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Bilingual Game Operations Support [Remote] | Century Games | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=14be9f406aabe952) |
-| Senior Tax Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Honolulu, HI, USA | [Apply](https://www.linkedin.com/jobs/view/4413839641) |
+| Bilingual Digital Marketing Specialist | CELLA | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=05326e92f3b8b4b2) |
 
 ### HR Jobs (Olympia, WA area) (11 results)
 
@@ -50,12 +49,13 @@ Jobs posted in the last 24 hours matching search criteria.
 
 All matching jobs found in the past week.
 
-### Japanese Jobs (Remote) (2 results)
+### Japanese Jobs (Remote) (3 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
 | Bilingual Japanese/English Tax Senior (CPA Firm) (CA/YM) | Activ8 Chicago | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=2aae27c08ea3e329) |
 | Bilingual Game Operations Support [Remote] | Century Games | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=14be9f406aabe952) |
+| Bilingual Digital Marketing Specialist | CELLA | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=05326e92f3b8b4b2) |
 
 ### HR Jobs (Olympia, WA area) (35 results)
 
