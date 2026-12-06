@@ -27,25 +27,20 @@ Jobs posted in the last 24 hours matching search criteria.
 
 _No matching jobs found_
 
-### HR Jobs (Olympia, WA area) (15 results)
+### HR Jobs (Olympia, WA area) (10 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Director Strategic Operations & Chief of Staff - HR Technology | CVS Health | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=67e4bb510a59d44f) |
-| Human Resources Manager | Rejuvenation Medical | Edgewood, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=33b60598c6ea1eab) |
-| Human Resources Manager | Harbor Foodservice | Kent, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=2e4ee8aae93bbfad) |
-| HR Business Partner, NACF | Amazon.com | DuPont, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=901a696835ab143d) |
-| Administrative Assistant 4 - Human Resources | Washington State Health Care Authority | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=e11fb1c2cc34b381) |
-| PRODUCTION HUMAN RESOURCES ASSISTANT - CLNW | CRESLINE | Chehalis, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=96b0503d4bf3a6d5) |
-| HR Analyst - Leave Services | King County, WA | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=618daa0b1164ed8f) |
+| partner resource manager (HR Business Partner), Greater Seattle Area | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=2ff17c4921a05d2d) |
+| director, Partner Resources (HR) – Global Supply Chain, Manufacturing & Distribution | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=93fc2baf5ba1cba3) |
+| Senior Human Resources Business Partner | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4497787598) |
+| Sr. Human Resources Business Partner, Infrastructure Supply Chain | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4455797475) |
+| partner resource manager (HR Business Partner), Greater Seattle Area | Starbucks | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497770428) |
+| Principal HRBP, (HR4HR) PXT | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4455914234) |
+| Human Resources (HR) Specialist | Robert Half | Shelton, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4476198536) |
+| Senior Manager, HR Cloud Operate | Deloitte | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4475062357) |
 | director, Partner Resources (HR) – Global Supply Chain, Manufacturing & Distribution | Starbucks | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497735862) |
-| Senior Human Resources Business Partner | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4497712013) |
-| Human Resources Manager | Trelleborg Sealing Solutions | Renton, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4472835354) |
-| Human Resources Business Partner | BRINC Drones | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4470510578) |
-| partner resource manager (HR Business Partner), Greater Seattle Area | Starbucks | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497743582) |
-| Principal HRBP, AWS HR | Amazon Web Services (AWS) | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4455915120) |
-| HR Business Partner, NACF | Amazon | Dupont, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4498833684) |
-| Human Resources Manager | Harbor Foodservice | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497710066) |
+| Head of HR | Tideworks Technology | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4491058523) |
 
 ## Last 7 Days
 
@@ -59,13 +54,10 @@ All matching jobs found in the past week.
 | Bilingual Game Operations Support [Remote] | Century Games | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=14be9f406aabe952) |
 | Bilingual Digital Marketing Specialist | CELLA | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=05326e92f3b8b4b2) |
 
-### HR Jobs (Olympia, WA area) (41 results)
+### HR Jobs (Olympia, WA area) (42 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Human Resources Administrator (Full Time) | Expansive Pioneer Building | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=a66d34d9d7cf7a92) |
-| STR MGMT/ASSET PROTECTION DEPT LEADER (HR) | Kroger | Renton, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4494276318) |
-| HR Generalist | LS Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4496030952) |
 | Human Resources & Staffing Coordinator | Dieringer School District | Lake Tapps, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=dc896e0f142f515e) |
 | Human Resources - Executive Administrative Assistant | Seattle Public Schools | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=fe103256c02c460f) |
 | Principal, HR4HR, People Experience and Technology | Amazon.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f89a01820e12f7da) |
@@ -104,6 +96,10 @@ All matching jobs found in the past week.
 | partner resource manager (HR Business Partner), Greater Seattle Area | Starbucks | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497743582) |
 | HR Business Partner, NACF | Amazon | Dupont, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4498833684) |
 | Human Resources Manager | Harbor Foodservice | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497710066) |
+| partner resource manager (HR Business Partner), Greater Seattle Area | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=2ff17c4921a05d2d) |
+| director, Partner Resources (HR) – Global Supply Chain, Manufacturing & Distribution | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=93fc2baf5ba1cba3) |
+| Senior Human Resources Business Partner | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4497787598) |
+| partner resource manager (HR Business Partner), Greater Seattle Area | Starbucks | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497770428) |
 
 <!-- DAILY_REPORT_END -->
 
