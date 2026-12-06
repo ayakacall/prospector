@@ -19,15 +19,13 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-05)
+## Daily Job Report (2026-12-06)
 
 Jobs posted in the last 24 hours matching search criteria.
 
-### Japanese Jobs (Remote) (1 results)
+### Japanese Jobs (Remote) (0 results)
 
-| Title | Company | Location | Link |
-|-------|---------|----------|------|
-| Bilingual Digital Marketing Specialist | CELLA | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=05326e92f3b8b4b2) |
+_No matching jobs found_
 
 ### HR Jobs (Olympia, WA area) (15 results)
 
