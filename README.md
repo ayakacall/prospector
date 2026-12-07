@@ -27,20 +27,17 @@ Jobs posted in the last 24 hours matching search criteria.
 
 _No matching jobs found_
 
-### HR Jobs (Olympia, WA area) (10 results)
+### HR Jobs (Olympia, WA area) (7 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| partner resource manager (HR Business Partner), Greater Seattle Area | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=2ff17c4921a05d2d) |
-| director, Partner Resources (HR) – Global Supply Chain, Manufacturing & Distribution | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=93fc2baf5ba1cba3) |
-| Senior Human Resources Business Partner | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4497787598) |
-| Sr. Human Resources Business Partner, Infrastructure Supply Chain | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4455797475) |
-| partner resource manager (HR Business Partner), Greater Seattle Area | Starbucks | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497770428) |
-| Principal HRBP, (HR4HR) PXT | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4455914234) |
-| Human Resources (HR) Specialist | Robert Half | Shelton, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4476198536) |
-| Senior Manager, HR Cloud Operate | Deloitte | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4475062357) |
-| director, Partner Resources (HR) – Global Supply Chain, Manufacturing & Distribution | Starbucks | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497735862) |
-| Head of HR | Tideworks Technology | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4491058523) |
+| HR Generalist | Linde | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=0725e4e236da8c62) |
+| Trident Security Solutions - WA - Human Resources Administrator | Trident Security Solutions | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f7977932d7c422b7) |
+| Director of People and Culture (HR) | Middleby Coffee | Renton, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4389840818) |
+| HR Director | BNBuilders | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4454664710) |
+| Human Resources Manager | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4496432173) |
+| HR Generalist | Robert Half | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4403042892) |
+| Sales Executive - HR Solutions (Seattle/Tacoma/Olympia) | Paychex | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4436624629) |
 
 ## Last 7 Days
 
@@ -54,7 +51,7 @@ All matching jobs found in the past week.
 | Bilingual Game Operations Support [Remote] | Century Games | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=14be9f406aabe952) |
 | Bilingual Digital Marketing Specialist | CELLA | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=05326e92f3b8b4b2) |
 
-### HR Jobs (Olympia, WA area) (42 results)
+### HR Jobs (Olympia, WA area) (45 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -100,6 +97,9 @@ All matching jobs found in the past week.
 | director, Partner Resources (HR) – Global Supply Chain, Manufacturing & Distribution | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=93fc2baf5ba1cba3) |
 | Senior Human Resources Business Partner | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4497787598) |
 | partner resource manager (HR Business Partner), Greater Seattle Area | Starbucks | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497770428) |
+| HR Generalist | Linde | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=0725e4e236da8c62) |
+| Trident Security Solutions - WA - Human Resources Administrator | Trident Security Solutions | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f7977932d7c422b7) |
+| Human Resources Manager | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4496432173) |
 
 <!-- DAILY_REPORT_END -->
 
