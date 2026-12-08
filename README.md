@@ -29,17 +29,14 @@ Jobs posted in the last 24 hours matching search criteria.
 |-------|---------|----------|------|
 | Bilingual Technical Account Specialist | Fueled | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=17bb46ff2d496468) |
 
-### HR Jobs (Olympia, WA area) (7 results)
+### HR Jobs (Olympia, WA area) (4 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| HR Generalist | Linde | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=0725e4e236da8c62) |
-| Trident Security Solutions - WA - Human Resources Administrator | Trident Security Solutions | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f7977932d7c422b7) |
-| Director of People and Culture (HR) | Middleby Coffee | Renton, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4389840818) |
-| HR Director | BNBuilders | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4454664710) |
-| Human Resources Manager | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4496432173) |
-| HR Generalist | Robert Half | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4403042892) |
-| Sales Executive - HR Solutions (Seattle/Tacoma/Olympia) | Paychex | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4436624629) |
+| Labor Relations Manager - Human Resources | State of Washington | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=233b6719a50cdb66) |
+| HR Generalist | Alta Forest Products | Chehalis, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=4d4596a18246f023) |
+| Sr. System Analyst - HR Systems - Seattle, WA (Hybrid) | Nordstrom | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=ce4220bba6e64336) |
+| Human Resources Director (Tribal) | AstroHire | Auburn, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=970054c43db99362) |
 
 ## Last 7 Days
 
@@ -54,7 +51,7 @@ All matching jobs found in the past week.
 | Bilingual Digital Marketing Specialist | CELLA | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=05326e92f3b8b4b2) |
 | Bilingual Technical Account Specialist | Fueled | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=17bb46ff2d496468) |
 
-### HR Jobs (Olympia, WA area) (45 results)
+### HR Jobs (Olympia, WA area) (49 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -103,6 +100,10 @@ All matching jobs found in the past week.
 | HR Generalist | Linde | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=0725e4e236da8c62) |
 | Trident Security Solutions - WA - Human Resources Administrator | Trident Security Solutions | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f7977932d7c422b7) |
 | Human Resources Manager | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4496432173) |
+| Labor Relations Manager - Human Resources | State of Washington | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=233b6719a50cdb66) |
+| HR Generalist | Alta Forest Products | Chehalis, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=4d4596a18246f023) |
+| Sr. System Analyst - HR Systems - Seattle, WA (Hybrid) | Nordstrom | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=ce4220bba6e64336) |
+| Human Resources Director (Tribal) | AstroHire | Auburn, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=970054c43db99362) |
 
 <!-- DAILY_REPORT_END -->
 
