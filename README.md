@@ -29,14 +29,27 @@ Jobs posted in the last 24 hours matching search criteria.
 |-------|---------|----------|------|
 | Sales Engineer - Japan | Mechasys | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=93b9887d36985592) |
 
-### HR Jobs (Olympia, WA area) (4 results)
+### HR Jobs (Olympia, WA area) (17 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Labor Relations Manager - Human Resources | State of Washington | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=233b6719a50cdb66) |
-| HR Generalist | Alta Forest Products | Chehalis, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=4d4596a18246f023) |
-| Sr. System Analyst - HR Systems - Seattle, WA (Hybrid) | Nordstrom | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=ce4220bba6e64336) |
-| Human Resources Director (Tribal) | AstroHire | Auburn, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=970054c43db99362) |
+| HRIS & Data Team Supervisor - Human Resource Consultant 4 - Permanent - 2026-10156 | State of Washington | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=bc078f069ef8d1b1) |
+| HRIS & Data Team Supervisor - Human Resource Consultant 4 - Permanent - 2026-10156 | Washington State Health Care Authority | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=389f5a3d6b2347c8) |
+| VP of Human Resources | YMCA | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=65f7fab6efb3e04e) |
+| Senior HRIS Analyst | Anduril | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=eff09ffc91013063) |
+| Sr. Human Resources Business Partner, Infrastructure Supply Chain | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4455797475) |
+| Principal, HR Business Partner, AWS AMER West Data Centers | Amazon Web Services (AWS) | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4462087828) |
+| Principal HRBP, Prime Video, Entertainment PXT | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4492090133) |
+| HR Generalist Investigations | Securitas Security Services USA, Inc. | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4491646789) |
+| Principal HRBP, AWS HR | Amazon Web Services (AWS) | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4475850065) |
+| Human Resources Director | Dough Zone Restaurant Group | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4498319400) |
+| Human Resources Manager | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497918248) |
+| Senior HR Advisor | Clyde & Co | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4491199630) |
+| HR Business Partner - Global E-commerce Operations (Seattle) | TikTok | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4499398416) |
+| Senior Director, People Partner- Sales | Cohesity | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500467329) |
+| Senior HR Business Partner (Woodinville, WA) | BDA, LLC | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4476684874) |
+| HR Generalist | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497923100) |
+| Managed Services HR Consultant  - Senior Associate | PwC | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500085829) |
 
 ## Last 7 Days
 
@@ -51,7 +64,7 @@ All matching jobs found in the past week.
 | Bilingual Technical Account Specialist | Fueled | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=17bb46ff2d496468) |
 | Sales Engineer - Japan | Mechasys | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=93b9887d36985592) |
 
-### HR Jobs (Olympia, WA area) (39 results)
+### HR Jobs (Olympia, WA area) (49 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -94,6 +107,16 @@ All matching jobs found in the past week.
 | HR Generalist | Alta Forest Products | Chehalis, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=4d4596a18246f023) |
 | Sr. System Analyst - HR Systems - Seattle, WA (Hybrid) | Nordstrom | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=ce4220bba6e64336) |
 | Human Resources Director (Tribal) | AstroHire | Auburn, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=970054c43db99362) |
+| HRIS & Data Team Supervisor - Human Resource Consultant 4 - Permanent - 2026-10156 | State of Washington | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=bc078f069ef8d1b1) |
+| HRIS & Data Team Supervisor - Human Resource Consultant 4 - Permanent - 2026-10156 | Washington State Health Care Authority | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=389f5a3d6b2347c8) |
+| VP of Human Resources | YMCA | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=65f7fab6efb3e04e) |
+| Senior HRIS Analyst | Anduril | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=eff09ffc91013063) |
+| Human Resources Director | Dough Zone Restaurant Group | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4498319400) |
+| Human Resources Manager | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497918248) |
+| HR Business Partner - Global E-commerce Operations (Seattle) | TikTok | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4499398416) |
+| Senior Director, People Partner- Sales | Cohesity | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500467329) |
+| HR Generalist | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497923100) |
+| Managed Services HR Consultant  - Senior Associate | PwC | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500085829) |
 
 <!-- DAILY_REPORT_END -->
 
