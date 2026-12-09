@@ -19,7 +19,7 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-08)
+## Daily Job Report (2026-12-09)
 
 Jobs posted in the last 24 hours matching search criteria.
 
@@ -27,7 +27,7 @@ Jobs posted in the last 24 hours matching search criteria.
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Bilingual Technical Account Specialist | Fueled | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=17bb46ff2d496468) |
+| Sales Engineer - Japan | Mechasys | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=93b9887d36985592) |
 
 ### HR Jobs (Olympia, WA area) (4 results)
 
@@ -46,25 +46,15 @@ All matching jobs found in the past week.
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Bilingual Japanese/English Tax Senior (CPA Firm) (CA/YM) | Activ8 Chicago | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=2aae27c08ea3e329) |
 | Bilingual Game Operations Support [Remote] | Century Games | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=14be9f406aabe952) |
 | Bilingual Digital Marketing Specialist | CELLA | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=05326e92f3b8b4b2) |
 | Bilingual Technical Account Specialist | Fueled | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=17bb46ff2d496468) |
+| Sales Engineer - Japan | Mechasys | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=93b9887d36985592) |
 
-### HR Jobs (Olympia, WA area) (49 results)
+### HR Jobs (Olympia, WA area) (39 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Human Resources & Staffing Coordinator | Dieringer School District | Lake Tapps, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=dc896e0f142f515e) |
-| Human Resources - Executive Administrative Assistant | Seattle Public Schools | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=fe103256c02c460f) |
-| Principal, HR4HR, People Experience and Technology | Amazon.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f89a01820e12f7da) |
-| Multi-site HR Manager | Parker Hannifin | Enumclaw, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=66c7146ee358cd1d) |
-| HR Business Partner (m/f/d) I Sumner, Washington, USA | Herrenknecht Tunnelling Systems USA, Inc. | Sumner, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=ad944b900b90d84f) |
-| Human Resources Assistant (Ord. Title: Personnel Specialist, Assistant) | Seattle Police Department | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4495102944) |
-| HR Recruitment Coordinator Bilingual Preferred: Russian/Ukrainian/English | All Ways Caring HomeCare | Federal Way, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4496903250) |
-| Academic Human Resources Manager | University of Washington | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497289133) |
-| Principal, HR4HR, People Experience and Technology | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497044482) |
-| People Operations Specialist | Evlo AI | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4496652364) |
 | Human Resources Assistant (Ord. Title: Personnel Specialist, Assistant) | City of Seattle | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=c743efafbadb2531) |
 | Human Resources & Financial Operations Specialist | THRIVE Wellness Clinic | Maple Valley, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=3f72940c8c75749f) |
 | Senior Human Resources Business Partner | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4497121901) |
