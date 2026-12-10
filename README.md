@@ -19,15 +19,13 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-09)
+## Daily Job Report (2026-12-10)
 
 Jobs posted in the last 24 hours matching search criteria.
 
-### Japanese Jobs (Remote) (1 results)
+### Japanese Jobs (Remote) (0 results)
 
-| Title | Company | Location | Link |
-|-------|---------|----------|------|
-| Sales Engineer - Japan | Mechasys | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=93b9887d36985592) |
+_No matching jobs found_
 
 ### HR Jobs (Olympia, WA area) (17 results)
 
@@ -64,16 +62,10 @@ All matching jobs found in the past week.
 | Bilingual Technical Account Specialist | Fueled | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=17bb46ff2d496468) |
 | Sales Engineer - Japan | Mechasys | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=93b9887d36985592) |
 
-### HR Jobs (Olympia, WA area) (49 results)
+### HR Jobs (Olympia, WA area) (43 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Human Resources Assistant (Ord. Title: Personnel Specialist, Assistant) | City of Seattle | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=c743efafbadb2531) |
-| Human Resources & Financial Operations Specialist | THRIVE Wellness Clinic | Maple Valley, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=3f72940c8c75749f) |
-| Senior Human Resources Business Partner | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4497121901) |
-| Senior Consultant, Oracle HCM Cloud Core HR | Deloitte | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4490310083) |
-| HR Business Partner | Rippling | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497624828) |
-| Human Resources (HR) Recruiter | Robert Half | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497647691) |
 | Administrative Assistant 4 - Human Resources | State of Washington | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=031233d4074b2d08) |
 | People Partner III | Uber | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=e1f7981a402a990b) |
 | Sr HR Business Partner, Amazon Ads | Amazon.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=2ffe93f27b2aaff5) |
