@@ -19,7 +19,7 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-10)
+## Daily Job Report (2026-12-11)
 
 Jobs posted in the last 24 hours matching search criteria.
 
@@ -27,27 +27,23 @@ Jobs posted in the last 24 hours matching search criteria.
 
 _No matching jobs found_
 
-### HR Jobs (Olympia, WA area) (17 results)
+### HR Jobs (Olympia, WA area) (13 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| HRIS & Data Team Supervisor - Human Resource Consultant 4 - Permanent - 2026-10156 | State of Washington | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=bc078f069ef8d1b1) |
-| HRIS & Data Team Supervisor - Human Resource Consultant 4 - Permanent - 2026-10156 | Washington State Health Care Authority | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=389f5a3d6b2347c8) |
-| VP of Human Resources | YMCA | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=65f7fab6efb3e04e) |
-| Senior HRIS Analyst | Anduril | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=eff09ffc91013063) |
-| Sr. Human Resources Business Partner, Infrastructure Supply Chain | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4455797475) |
-| Principal, HR Business Partner, AWS AMER West Data Centers | Amazon Web Services (AWS) | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4462087828) |
-| Principal HRBP, Prime Video, Entertainment PXT | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4492090133) |
-| HR Generalist Investigations | Securitas Security Services USA, Inc. | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4491646789) |
-| Principal HRBP, AWS HR | Amazon Web Services (AWS) | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4475850065) |
-| Human Resources Director | Dough Zone Restaurant Group | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4498319400) |
-| Human Resources Manager | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497918248) |
-| Senior HR Advisor | Clyde & Co | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4491199630) |
-| HR Business Partner - Global E-commerce Operations (Seattle) | TikTok | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4499398416) |
-| Senior Director, People Partner- Sales | Cohesity | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500467329) |
-| Senior HR Business Partner (Woodinville, WA) | BDA, LLC | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4476684874) |
-| HR Generalist | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497923100) |
-| Managed Services HR Consultant  - Senior Associate | PwC | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500085829) |
+| Lead People Operations Specialist | MCG Health | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=8e329c85d6485d5a) |
+| Principal Product Manager - Technical, A to Z HR Experience and Tooling | Amazon.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=d5302948951c8204) |
+| Vice President of Human Resources | Dowbuilt | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4466802072) |
+| Human Resources Generalist | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4499778136) |
+| HR Operations Specialist - School of Medicine, Integrated Resources, Staff HR, Rainier Partnership Team | University of Washington | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501048602) |
+| Human Resources Manager | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4498338681) |
+| Human Resources Coordinator | RAM Mounts | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4498345117) |
+| Human Resources | Sierra Pacific Company | Aberdeen, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500845191) |
+| Human Resources & Talent Acquisition Director | HHS, LLC | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4492108233) |
+| Lead People Operations Specialist | MCG Health | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4498351237) |
+| HR Generalist | Alta Forest Products LLC | Chehalis, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4499771347) |
+| Human Resources (HR) Specialist | Robert Half | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500832171) |
+| Principal Product Manager - Technical, A to Z HR Experience and Tooling | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500809752) |
 
 ## Last 7 Days
 
@@ -62,7 +58,7 @@ All matching jobs found in the past week.
 | Bilingual Technical Account Specialist | Fueled | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=17bb46ff2d496468) |
 | Sales Engineer - Japan | Mechasys | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=93b9887d36985592) |
 
-### HR Jobs (Olympia, WA area) (43 results)
+### HR Jobs (Olympia, WA area) (54 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -109,6 +105,17 @@ All matching jobs found in the past week.
 | Senior Director, People Partner- Sales | Cohesity | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500467329) |
 | HR Generalist | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497923100) |
 | Managed Services HR Consultant  - Senior Associate | PwC | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500085829) |
+| Lead People Operations Specialist | MCG Health | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=8e329c85d6485d5a) |
+| Principal Product Manager - Technical, A to Z HR Experience and Tooling | Amazon.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=d5302948951c8204) |
+| Human Resources Generalist | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4499778136) |
+| HR Operations Specialist - School of Medicine, Integrated Resources, Staff HR, Rainier Partnership Team | University of Washington | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501048602) |
+| Human Resources Manager | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4498338681) |
+| Human Resources Coordinator | RAM Mounts | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4498345117) |
+| Human Resources | Sierra Pacific Company | Aberdeen, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500845191) |
+| Lead People Operations Specialist | MCG Health | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4498351237) |
+| HR Generalist | Alta Forest Products LLC | Chehalis, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4499771347) |
+| Human Resources (HR) Specialist | Robert Half | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500832171) |
+| Principal Product Manager - Technical, A to Z HR Experience and Tooling | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500809752) |
 
 <!-- DAILY_REPORT_END -->
 
