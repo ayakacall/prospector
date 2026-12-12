@@ -31,23 +31,22 @@ Jobs posted in the last 24 hours matching search criteria.
 | Payroll Staff Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Teaneck, NJ, USA | [Apply](https://www.linkedin.com/jobs/view/4500174971) |
 | Remote Japanese / English Bilingual Administrative Assistant –  BPO (KID) | Activ8 Recruitment & Solutions | New York, NY, USA | [Apply](https://www.linkedin.com/jobs/view/4501521726) |
 
-### HR Jobs (Olympia, WA area) (13 results)
+### HR Jobs (Olympia, WA area) (12 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Lead People Operations Specialist | MCG Health | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=8e329c85d6485d5a) |
-| Principal Product Manager - Technical, A to Z HR Experience and Tooling | Amazon.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=d5302948951c8204) |
-| Vice President of Human Resources | Dowbuilt | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4466802072) |
-| Human Resources Generalist | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4499778136) |
-| HR Operations Specialist - School of Medicine, Integrated Resources, Staff HR, Rainier Partnership Team | University of Washington | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501048602) |
-| Human Resources Manager | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4498338681) |
-| Human Resources Coordinator | RAM Mounts | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4498345117) |
-| Human Resources | Sierra Pacific Company | Aberdeen, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500845191) |
-| Human Resources & Talent Acquisition Director | HHS, LLC | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4492108233) |
-| Lead People Operations Specialist | MCG Health | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4498351237) |
-| HR Generalist | Alta Forest Products LLC | Chehalis, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4499771347) |
-| Human Resources (HR) Specialist | Robert Half | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500832171) |
-| Principal Product Manager - Technical, A to Z HR Experience and Tooling | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500809752) |
+| Human Resources Data Specialist | Sumner-Bonney Lake School District | Sumner, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=71a477c0953c05b3) |
+| senior project manager, Partner Resources (HR) | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=0700b14f5c865f36) |
+| Human Resources Generalist | HD Supply | Kent, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=6472bcaa6f5d4559) |
+| Human Resources Business Partner – Hospitality & Food and Beverage | Onni Group | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=b1c10520abd4232b) |
+| Human Resources Manager | Metric Geo | Boise, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=6a8b64e7500b3fdd) |
+| People Operations Manager | Gradial | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4492527671) |
+| People Operations Partner | Kestra Medical Technologies, Inc. | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4492172896) |
+| Human Resources Assistant - Receptionist | Kenworth Truck Co. | Renton, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501549006) |
+| Human Resources Generalist | HD Supply | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501303252) |
+| Human Resources Coordinator | Matrix Finance and Accounting | Mercer Island, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500501551) |
+| Human Resources Coordinator | Akin (formerly Children's Home Society of Washington + Childhaven) | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4499519248) |
+| HR Specialist | Hermanson Company | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501551512) |
 
 ## Last 7 Days
 
@@ -63,7 +62,7 @@ All matching jobs found in the past week.
 | Payroll Staff Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Teaneck, NJ, USA | [Apply](https://www.linkedin.com/jobs/view/4500174971) |
 | Remote Japanese / English Bilingual Administrative Assistant –  BPO (KID) | Activ8 Recruitment & Solutions | New York, NY, USA | [Apply](https://www.linkedin.com/jobs/view/4501521726) |
 
-### HR Jobs (Olympia, WA area) (44 results)
+### HR Jobs (Olympia, WA area) (54 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -111,6 +110,16 @@ All matching jobs found in the past week.
 | HR Generalist | Alta Forest Products LLC | Chehalis, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4499771347) |
 | Human Resources (HR) Specialist | Robert Half | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500832171) |
 | Principal Product Manager - Technical, A to Z HR Experience and Tooling | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500809752) |
+| Human Resources Data Specialist | Sumner-Bonney Lake School District | Sumner, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=71a477c0953c05b3) |
+| senior project manager, Partner Resources (HR) | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=0700b14f5c865f36) |
+| Human Resources Generalist | HD Supply | Kent, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=6472bcaa6f5d4559) |
+| Human Resources Business Partner – Hospitality & Food and Beverage | Onni Group | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=b1c10520abd4232b) |
+| Human Resources Manager | Metric Geo | Boise, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=6a8b64e7500b3fdd) |
+| Human Resources Assistant - Receptionist | Kenworth Truck Co. | Renton, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501549006) |
+| Human Resources Generalist | HD Supply | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501303252) |
+| Human Resources Coordinator | Matrix Finance and Accounting | Mercer Island, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500501551) |
+| Human Resources Coordinator | Akin (formerly Children's Home Society of Washington + Childhaven) | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4499519248) |
+| HR Specialist | Hermanson Company | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501551512) |
 
 <!-- DAILY_REPORT_END -->
 
