@@ -19,13 +19,17 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-11)
+## Daily Job Report (2026-12-12)
 
 Jobs posted in the last 24 hours matching search criteria.
 
-### Japanese Jobs (Remote) (0 results)
+### Japanese Jobs (Remote) (3 results)
 
-_No matching jobs found_
+| Title | Company | Location | Link |
+|-------|---------|----------|------|
+| Audit Staff Accountant - Japanese/English - Hybrid/Remote | EOS Accountants LLP | Torrance, CA, USA | [Apply](https://www.linkedin.com/jobs/view/4489282312) |
+| Payroll Staff Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Teaneck, NJ, USA | [Apply](https://www.linkedin.com/jobs/view/4500174971) |
+| Remote Japanese / English Bilingual Administrative Assistant –  BPO (KID) | Activ8 Recruitment & Solutions | New York, NY, USA | [Apply](https://www.linkedin.com/jobs/view/4501521726) |
 
 ### HR Jobs (Olympia, WA area) (13 results)
 
@@ -49,29 +53,20 @@ _No matching jobs found_
 
 All matching jobs found in the past week.
 
-### Japanese Jobs (Remote) (4 results)
+### Japanese Jobs (Remote) (5 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Bilingual Game Operations Support [Remote] | Century Games | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=14be9f406aabe952) |
 | Bilingual Digital Marketing Specialist | CELLA | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=05326e92f3b8b4b2) |
 | Bilingual Technical Account Specialist | Fueled | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=17bb46ff2d496468) |
 | Sales Engineer - Japan | Mechasys | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=93b9887d36985592) |
+| Payroll Staff Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Teaneck, NJ, USA | [Apply](https://www.linkedin.com/jobs/view/4500174971) |
+| Remote Japanese / English Bilingual Administrative Assistant –  BPO (KID) | Activ8 Recruitment & Solutions | New York, NY, USA | [Apply](https://www.linkedin.com/jobs/view/4501521726) |
 
-### HR Jobs (Olympia, WA area) (54 results)
+### HR Jobs (Olympia, WA area) (44 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Administrative Assistant 4 - Human Resources | State of Washington | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=031233d4074b2d08) |
-| People Partner III | Uber | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=e1f7981a402a990b) |
-| Sr HR Business Partner, Amazon Ads | Amazon.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=2ffe93f27b2aaff5) |
-| Centralia-Substitute Coordinator/HR Receptionist(District Office) Temporary 2027 | CENTRALIA SCHOOL DISTRICT | Centralia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=37d0c91ef1ea7bbf) |
-| Sr. HR Partner, AWS BeXT HR Partner Team | Amazon Web Services (AWS) | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4495748674) |
-| Human Resources Generalist - FT | Pioneer Human Services | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4496551203) |
-| People Partner, Immigration | Fluidstack | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4495746958) |
-| HR Manager | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4497342284) |
-| Sr. HR Business Partner | Blue Origin | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4495711762) |
-| Human Resources Manager | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4497339458) |
 | Director Strategic Operations & Chief of Staff - HR Technology | CVS Health | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=67e4bb510a59d44f) |
 | Human Resources Manager | Rejuvenation Medical | Edgewood, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=33b60598c6ea1eab) |
 | Human Resources Manager | Harbor Foodservice | Kent, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=2e4ee8aae93bbfad) |
