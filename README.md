@@ -23,13 +23,9 @@ All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 Jobs posted in the last 24 hours matching search criteria.
 
-### Japanese Jobs (Remote) (3 results)
+### Japanese Jobs (Remote) (0 results)
 
-| Title | Company | Location | Link |
-|-------|---------|----------|------|
-| Audit Staff Accountant - Japanese/English - Hybrid/Remote | EOS Accountants LLP | Torrance, CA, USA | [Apply](https://www.linkedin.com/jobs/view/4489282312) |
-| Payroll Staff Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Teaneck, NJ, USA | [Apply](https://www.linkedin.com/jobs/view/4500174971) |
-| Remote Japanese / English Bilingual Administrative Assistant –  BPO (KID) | Activ8 Recruitment & Solutions | New York, NY, USA | [Apply](https://www.linkedin.com/jobs/view/4501521726) |
+_No matching jobs found_
 
 ### HR Jobs (Olympia, WA area) (12 results)
 
@@ -52,32 +48,19 @@ Jobs posted in the last 24 hours matching search criteria.
 
 All matching jobs found in the past week.
 
-### Japanese Jobs (Remote) (5 results)
+### Japanese Jobs (Remote) (4 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Bilingual Digital Marketing Specialist | CELLA | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=05326e92f3b8b4b2) |
 | Bilingual Technical Account Specialist | Fueled | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=17bb46ff2d496468) |
 | Sales Engineer - Japan | Mechasys | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=93b9887d36985592) |
 | Payroll Staff Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Teaneck, NJ, USA | [Apply](https://www.linkedin.com/jobs/view/4500174971) |
 | Remote Japanese / English Bilingual Administrative Assistant –  BPO (KID) | Activ8 Recruitment & Solutions | New York, NY, USA | [Apply](https://www.linkedin.com/jobs/view/4501521726) |
 
-### HR Jobs (Olympia, WA area) (54 results)
+### HR Jobs (Olympia, WA area) (42 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Director Strategic Operations & Chief of Staff - HR Technology | CVS Health | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=67e4bb510a59d44f) |
-| Human Resources Manager | Rejuvenation Medical | Edgewood, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=33b60598c6ea1eab) |
-| Human Resources Manager | Harbor Foodservice | Kent, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=2e4ee8aae93bbfad) |
-| HR Business Partner, NACF | Amazon.com | DuPont, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=901a696835ab143d) |
-| Administrative Assistant 4 - Human Resources | Washington State Health Care Authority | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=e11fb1c2cc34b381) |
-| PRODUCTION HUMAN RESOURCES ASSISTANT - CLNW | CRESLINE | Chehalis, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=96b0503d4bf3a6d5) |
-| HR Analyst - Leave Services | King County, WA | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=618daa0b1164ed8f) |
-| director, Partner Resources (HR) – Global Supply Chain, Manufacturing & Distribution | Starbucks | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497735862) |
-| Senior Human Resources Business Partner | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4497712013) |
-| partner resource manager (HR Business Partner), Greater Seattle Area | Starbucks | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497743582) |
-| HR Business Partner, NACF | Amazon | Dupont, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4498833684) |
-| Human Resources Manager | Harbor Foodservice | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497710066) |
 | partner resource manager (HR Business Partner), Greater Seattle Area | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=2ff17c4921a05d2d) |
 | director, Partner Resources (HR) – Global Supply Chain, Manufacturing & Distribution | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=93fc2baf5ba1cba3) |
 | Senior Human Resources Business Partner | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4497787598) |
