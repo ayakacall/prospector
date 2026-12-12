@@ -27,22 +27,21 @@ Jobs posted in the last 24 hours matching search criteria.
 
 _No matching jobs found_
 
-### HR Jobs (Olympia, WA area) (12 results)
+### HR Jobs (Olympia, WA area) (11 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Human Resources Data Specialist | Sumner-Bonney Lake School District | Sumner, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=71a477c0953c05b3) |
-| senior project manager, Partner Resources (HR) | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=0700b14f5c865f36) |
-| Human Resources Generalist | HD Supply | Kent, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=6472bcaa6f5d4559) |
-| Human Resources Business Partner – Hospitality & Food and Beverage | Onni Group | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=b1c10520abd4232b) |
-| Human Resources Manager | Metric Geo | Boise, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=6a8b64e7500b3fdd) |
-| People Operations Manager | Gradial | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4492527671) |
-| People Operations Partner | Kestra Medical Technologies, Inc. | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4492172896) |
-| Human Resources Assistant - Receptionist | Kenworth Truck Co. | Renton, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501549006) |
-| Human Resources Generalist | HD Supply | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501303252) |
-| Human Resources Coordinator | Matrix Finance and Accounting | Mercer Island, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500501551) |
+| HR Consultant | Tradewind Consulting | Gig Harbor, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=7baf784875d969aa) |
+| Human Resource Consultant 3 (with in-training from HRC 1) / Talent Acquisition | Washington State Health Care Authority | Tumwater, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=3e43d0c648795fce) |
+| HR Benefits Specialist | Island Enterprises Inc | Shelton, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f600871d4542dd05) |
+| Human Resource Consultant 3 (with in-training from HRC 1) / Talent Acquisition | State of Washington | Tumwater, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=ff7a0e17f21069e0) |
+| Human Resources Assistant - Receptionist | PACCAR | Renton, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=5fcdc3091d7afe8f) |
+| People Operations Specialist | Nscale | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4477481462) |
+| Head of HR | Tideworks Technology | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501593816) |
+| Principal AI & HR Systems Partner | Circle | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4491945262) |
+| Human Resources (HR) Specialist | Robert Half | Shelton, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4476198536) |
 | Human Resources Coordinator | Akin (formerly Children's Home Society of Washington + Childhaven) | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4499519248) |
-| HR Specialist | Hermanson Company | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501551512) |
+| Human Resources Coordinator | Addison Group | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500522526) |
 
 ## Last 7 Days
 
@@ -57,7 +56,7 @@ All matching jobs found in the past week.
 | Payroll Staff Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Teaneck, NJ, USA | [Apply](https://www.linkedin.com/jobs/view/4500174971) |
 | Remote Japanese / English Bilingual Administrative Assistant –  BPO (KID) | Activ8 Recruitment & Solutions | New York, NY, USA | [Apply](https://www.linkedin.com/jobs/view/4501521726) |
 
-### HR Jobs (Olympia, WA area) (42 results)
+### HR Jobs (Olympia, WA area) (48 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -103,6 +102,12 @@ All matching jobs found in the past week.
 | Human Resources Coordinator | Matrix Finance and Accounting | Mercer Island, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500501551) |
 | Human Resources Coordinator | Akin (formerly Children's Home Society of Washington + Childhaven) | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4499519248) |
 | HR Specialist | Hermanson Company | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501551512) |
+| HR Consultant | Tradewind Consulting | Gig Harbor, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=7baf784875d969aa) |
+| Human Resource Consultant 3 (with in-training from HRC 1) / Talent Acquisition | Washington State Health Care Authority | Tumwater, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=3e43d0c648795fce) |
+| HR Benefits Specialist | Island Enterprises Inc | Shelton, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f600871d4542dd05) |
+| Human Resource Consultant 3 (with in-training from HRC 1) / Talent Acquisition | State of Washington | Tumwater, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=ff7a0e17f21069e0) |
+| Head of HR | Tideworks Technology | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501593816) |
+| Human Resources Coordinator | Addison Group | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500522526) |
 
 <!-- DAILY_REPORT_END -->
 
