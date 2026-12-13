@@ -19,7 +19,7 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-12)
+## Daily Job Report (2026-12-13)
 
 Jobs posted in the last 24 hours matching search criteria.
 
@@ -56,14 +56,10 @@ All matching jobs found in the past week.
 | Payroll Staff Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Teaneck, NJ, USA | [Apply](https://www.linkedin.com/jobs/view/4500174971) |
 | Remote Japanese / English Bilingual Administrative Assistant –  BPO (KID) | Activ8 Recruitment & Solutions | New York, NY, USA | [Apply](https://www.linkedin.com/jobs/view/4501521726) |
 
-### HR Jobs (Olympia, WA area) (48 results)
+### HR Jobs (Olympia, WA area) (44 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| partner resource manager (HR Business Partner), Greater Seattle Area | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=2ff17c4921a05d2d) |
-| director, Partner Resources (HR) – Global Supply Chain, Manufacturing & Distribution | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=93fc2baf5ba1cba3) |
-| Senior Human Resources Business Partner | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4497787598) |
-| partner resource manager (HR Business Partner), Greater Seattle Area | Starbucks | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497770428) |
 | HR Generalist | Linde | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=0725e4e236da8c62) |
 | Trident Security Solutions - WA - Human Resources Administrator | Trident Security Solutions | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f7977932d7c422b7) |
 | Human Resources Manager | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4496432173) |
