@@ -19,13 +19,15 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-13)
+## Daily Job Report (2026-12-15)
 
 Jobs posted in the last 24 hours matching search criteria.
 
-### Japanese Jobs (Remote) (0 results)
+### Japanese Jobs (Remote) (1 results)
 
-_No matching jobs found_
+| Title | Company | Location | Link |
+|-------|---------|----------|------|
+| 【日本語バイリンガル】Japanese Bilingual Sr. Recruiter - Remote | Leverages U.S. Inc. | New York City Metropolitan Area | [Apply](https://www.linkedin.com/jobs/view/4502240739) |
 
 ### HR Jobs (Olympia, WA area) (0 results)
 
@@ -35,7 +37,7 @@ _No matching jobs found_
 
 All matching jobs found in the past week.
 
-### Japanese Jobs (Remote) (4 results)
+### Japanese Jobs (Remote) (5 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -43,14 +45,12 @@ All matching jobs found in the past week.
 | Sales Engineer - Japan | Mechasys | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=93b9887d36985592) |
 | Payroll Staff Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Teaneck, NJ, USA | [Apply](https://www.linkedin.com/jobs/view/4500174971) |
 | Remote Japanese / English Bilingual Administrative Assistant –  BPO (KID) | Activ8 Recruitment & Solutions | New York, NY, USA | [Apply](https://www.linkedin.com/jobs/view/4501521726) |
+| 【日本語バイリンガル】Japanese Bilingual Sr. Recruiter - Remote | Leverages U.S. Inc. | New York City Metropolitan Area | [Apply](https://www.linkedin.com/jobs/view/4502240739) |
 
-### HR Jobs (Olympia, WA area) (44 results)
+### HR Jobs (Olympia, WA area) (41 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| HR Generalist | Linde | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=0725e4e236da8c62) |
-| Trident Security Solutions - WA - Human Resources Administrator | Trident Security Solutions | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f7977932d7c422b7) |
-| Human Resources Manager | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4496432173) |
 | Labor Relations Manager - Human Resources | State of Washington | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=233b6719a50cdb66) |
 | HR Generalist | Alta Forest Products | Chehalis, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=4d4596a18246f023) |
 | Sr. System Analyst - HR Systems - Seattle, WA (Hybrid) | Nordstrom | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=ce4220bba6e64336) |
