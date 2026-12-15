@@ -29,9 +29,11 @@ Jobs posted in the last 24 hours matching search criteria.
 |-------|---------|----------|------|
 | 【日本語バイリンガル】Japanese Bilingual Sr. Recruiter - Remote | Leverages U.S. Inc. | New York City Metropolitan Area | [Apply](https://www.linkedin.com/jobs/view/4502240739) |
 
-### HR Jobs (Olympia, WA area) (0 results)
+### HR Jobs (Olympia, WA area) (1 results)
 
-_No matching jobs found_
+| Title | Company | Location | Link |
+|-------|---------|----------|------|
+| Sr. HR Operations Analyst | Rover.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=2f1cd0a09d157754) |
 
 ## Last 7 Days
 
@@ -47,7 +49,7 @@ All matching jobs found in the past week.
 | Remote Japanese / English Bilingual Administrative Assistant –  BPO (KID) | Activ8 Recruitment & Solutions | New York, NY, USA | [Apply](https://www.linkedin.com/jobs/view/4501521726) |
 | 【日本語バイリンガル】Japanese Bilingual Sr. Recruiter - Remote | Leverages U.S. Inc. | New York City Metropolitan Area | [Apply](https://www.linkedin.com/jobs/view/4502240739) |
 
-### HR Jobs (Olympia, WA area) (41 results)
+### HR Jobs (Olympia, WA area) (42 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -92,6 +94,7 @@ All matching jobs found in the past week.
 | Human Resource Consultant 3 (with in-training from HRC 1) / Talent Acquisition | State of Washington | Tumwater, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=ff7a0e17f21069e0) |
 | Head of HR | Tideworks Technology | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501593816) |
 | Human Resources Coordinator | Addison Group | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500522526) |
+| Sr. HR Operations Analyst | Rover.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=2f1cd0a09d157754) |
 
 <!-- DAILY_REPORT_END -->
 
