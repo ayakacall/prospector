@@ -19,15 +19,17 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-15)
+## Daily Job Report (2026-12-16)
 
 Jobs posted in the last 24 hours matching search criteria.
 
-### Japanese Jobs (Remote) (1 results)
+### Japanese Jobs (Remote) (3 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| 【日本語バイリンガル】Japanese Bilingual Sr. Recruiter - Remote | Leverages U.S. Inc. | New York City Metropolitan Area | [Apply](https://www.linkedin.com/jobs/view/4502240739) |
+| Android Smartphone Rater - Japanese (Remote) | Blueberry | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=14590c9f72e36687) |
+| Generative AI Associate Japanese Speaking - Flexible Hours | Innodata | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=819a04a47cbd2761) |
+| Tax Staff Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Honolulu, HI, USA | [Apply](https://www.linkedin.com/jobs/view/4494096191) |
 
 ### HR Jobs (Olympia, WA area) (1 results)
 
@@ -39,24 +41,21 @@ Jobs posted in the last 24 hours matching search criteria.
 
 All matching jobs found in the past week.
 
-### Japanese Jobs (Remote) (5 results)
+### Japanese Jobs (Remote) (6 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Bilingual Technical Account Specialist | Fueled | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=17bb46ff2d496468) |
 | Sales Engineer - Japan | Mechasys | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=93b9887d36985592) |
 | Payroll Staff Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Teaneck, NJ, USA | [Apply](https://www.linkedin.com/jobs/view/4500174971) |
 | Remote Japanese / English Bilingual Administrative Assistant –  BPO (KID) | Activ8 Recruitment & Solutions | New York, NY, USA | [Apply](https://www.linkedin.com/jobs/view/4501521726) |
 | 【日本語バイリンガル】Japanese Bilingual Sr. Recruiter - Remote | Leverages U.S. Inc. | New York City Metropolitan Area | [Apply](https://www.linkedin.com/jobs/view/4502240739) |
+| Android Smartphone Rater - Japanese (Remote) | Blueberry | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=14590c9f72e36687) |
+| Generative AI Associate Japanese Speaking - Flexible Hours | Innodata | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=819a04a47cbd2761) |
 
-### HR Jobs (Olympia, WA area) (42 results)
+### HR Jobs (Olympia, WA area) (38 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Labor Relations Manager - Human Resources | State of Washington | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=233b6719a50cdb66) |
-| HR Generalist | Alta Forest Products | Chehalis, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=4d4596a18246f023) |
-| Sr. System Analyst - HR Systems - Seattle, WA (Hybrid) | Nordstrom | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=ce4220bba6e64336) |
-| Human Resources Director (Tribal) | AstroHire | Auburn, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=970054c43db99362) |
 | HRIS & Data Team Supervisor - Human Resource Consultant 4 - Permanent - 2026-10156 | State of Washington | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=bc078f069ef8d1b1) |
 | HRIS & Data Team Supervisor - Human Resource Consultant 4 - Permanent - 2026-10156 | Washington State Health Care Authority | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=389f5a3d6b2347c8) |
 | VP of Human Resources | YMCA | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=65f7fab6efb3e04e) |
