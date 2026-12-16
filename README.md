@@ -29,11 +29,21 @@ Jobs posted in the last 24 hours matching search criteria.
 |-------|---------|----------|------|
 | Generative AI Associate Japanese Speaking - Flexible Hours | Innodata | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=819a04a47cbd2761) |
 
-### HR Jobs (Olympia, WA area) (1 results)
+### HR Jobs (Olympia, WA area) (11 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
+| Human Resources/ Training Manager | Life Force Services, Inc. | Lakewood, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=cedb4581e105a22e) |
+| HR Partner, Stores G&A | Amazon.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=61b74737d4572278) |
+| Crowne Plaza Seattle - Director Human Resources | Aimbridge Hospitality | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=95e48cbf665cf852) |
 | HR Operations & Technology Lead | Columbia Distributing Company | Kent, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f9386a930f5116bf) |
+| Office Manager – HR, Payroll & Bookkeeping | ClearNet Communications | Renton, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=922e3498e8ed2030) |
+| Crowne Plaza Seattle - Director Human Resources | Aimbridge Hospitality | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503079209) |
+| Senior HR Analyst, Employee Relations | Seattle Housing Authority | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501124016) |
+| HR Generalist Investigations | Securitas Security Services USA, Inc. | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4491646789) |
+| Staff People Partner, Corporate Functions | Databricks | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4485051405) |
+| Representative, Human Resources | McLane Company, Inc. | Lakewood, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4502107351) |
+| HR Partner, Stores G&A | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503057670) |
 
 ## Last 7 Days
 
@@ -50,7 +60,7 @@ All matching jobs found in the past week.
 | Android Smartphone Rater - Japanese (Remote) | Blueberry | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=14590c9f72e36687) |
 | Generative AI Associate Japanese Speaking - Flexible Hours | Innodata | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=819a04a47cbd2761) |
 
-### HR Jobs (Olympia, WA area) (39 results)
+### HR Jobs (Olympia, WA area) (47 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -93,6 +103,14 @@ All matching jobs found in the past week.
 | Human Resources Coordinator | Addison Group | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500522526) |
 | Sr. HR Operations Analyst | Rover.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=2f1cd0a09d157754) |
 | HR Operations & Technology Lead | Columbia Distributing Company | Kent, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f9386a930f5116bf) |
+| Human Resources/ Training Manager | Life Force Services, Inc. | Lakewood, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=cedb4581e105a22e) |
+| HR Partner, Stores G&A | Amazon.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=61b74737d4572278) |
+| Crowne Plaza Seattle - Director Human Resources | Aimbridge Hospitality | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=95e48cbf665cf852) |
+| Office Manager – HR, Payroll & Bookkeeping | ClearNet Communications | Renton, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=922e3498e8ed2030) |
+| Crowne Plaza Seattle - Director Human Resources | Aimbridge Hospitality | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503079209) |
+| Senior HR Analyst, Employee Relations | Seattle Housing Authority | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501124016) |
+| Representative, Human Resources | McLane Company, Inc. | Lakewood, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4502107351) |
+| HR Partner, Stores G&A | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503057670) |
 
 <!-- DAILY_REPORT_END -->
 
