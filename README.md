@@ -23,13 +23,11 @@ All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 Jobs posted in the last 24 hours matching search criteria.
 
-### Japanese Jobs (Remote) (3 results)
+### Japanese Jobs (Remote) (1 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Android Smartphone Rater - Japanese (Remote) | Blueberry | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=14590c9f72e36687) |
 | Generative AI Associate Japanese Speaking - Flexible Hours | Innodata | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=819a04a47cbd2761) |
-| Tax Staff Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Honolulu, HI, USA | [Apply](https://www.linkedin.com/jobs/view/4494096191) |
 
 ### HR Jobs (Olympia, WA area) (1 results)
 
