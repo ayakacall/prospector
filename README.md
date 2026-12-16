@@ -35,7 +35,7 @@ Jobs posted in the last 24 hours matching search criteria.
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Sr. HR Operations Analyst | Rover.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=2f1cd0a09d157754) |
+| HR Operations & Technology Lead | Columbia Distributing Company | Kent, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f9386a930f5116bf) |
 
 ## Last 7 Days
 
@@ -52,7 +52,7 @@ All matching jobs found in the past week.
 | Android Smartphone Rater - Japanese (Remote) | Blueberry | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=14590c9f72e36687) |
 | Generative AI Associate Japanese Speaking - Flexible Hours | Innodata | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=819a04a47cbd2761) |
 
-### HR Jobs (Olympia, WA area) (38 results)
+### HR Jobs (Olympia, WA area) (39 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -94,6 +94,7 @@ All matching jobs found in the past week.
 | Head of HR | Tideworks Technology | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501593816) |
 | Human Resources Coordinator | Addison Group | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500522526) |
 | Sr. HR Operations Analyst | Rover.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=2f1cd0a09d157754) |
+| HR Operations & Technology Lead | Columbia Distributing Company | Kent, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f9386a930f5116bf) |
 
 <!-- DAILY_REPORT_END -->
 
