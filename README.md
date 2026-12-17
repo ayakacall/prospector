@@ -19,7 +19,7 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-16)
+## Daily Job Report (2026-12-17)
 
 Jobs posted in the last 24 hours matching search criteria.
 
@@ -27,7 +27,7 @@ Jobs posted in the last 24 hours matching search criteria.
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Generative AI Associate Japanese Speaking - Flexible Hours | Innodata | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=819a04a47cbd2761) |
+| Business Development Representative, Japan | GitLab Inc | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=41cad51ee0655371) |
 
 ### HR Jobs (Olympia, WA area) (11 results)
 
@@ -53,27 +53,17 @@ All matching jobs found in the past week.
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Sales Engineer - Japan | Mechasys | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=93b9887d36985592) |
 | Payroll Staff Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Teaneck, NJ, USA | [Apply](https://www.linkedin.com/jobs/view/4500174971) |
 | Remote Japanese / English Bilingual Administrative Assistant –  BPO (KID) | Activ8 Recruitment & Solutions | New York, NY, USA | [Apply](https://www.linkedin.com/jobs/view/4501521726) |
 | 【日本語バイリンガル】Japanese Bilingual Sr. Recruiter - Remote | Leverages U.S. Inc. | New York City Metropolitan Area | [Apply](https://www.linkedin.com/jobs/view/4502240739) |
 | Android Smartphone Rater - Japanese (Remote) | Blueberry | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=14590c9f72e36687) |
 | Generative AI Associate Japanese Speaking - Flexible Hours | Innodata | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=819a04a47cbd2761) |
+| Business Development Representative, Japan | GitLab Inc | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=41cad51ee0655371) |
 
-### HR Jobs (Olympia, WA area) (47 results)
+### HR Jobs (Olympia, WA area) (37 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| HRIS & Data Team Supervisor - Human Resource Consultant 4 - Permanent - 2026-10156 | State of Washington | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=bc078f069ef8d1b1) |
-| HRIS & Data Team Supervisor - Human Resource Consultant 4 - Permanent - 2026-10156 | Washington State Health Care Authority | Olympia, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=389f5a3d6b2347c8) |
-| VP of Human Resources | YMCA | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=65f7fab6efb3e04e) |
-| Senior HRIS Analyst | Anduril | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=eff09ffc91013063) |
-| Human Resources Director | Dough Zone Restaurant Group | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4498319400) |
-| Human Resources Manager | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497918248) |
-| HR Business Partner - Global E-commerce Operations (Seattle) | TikTok | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4499398416) |
-| Senior Director, People Partner- Sales | Cohesity | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500467329) |
-| HR Generalist | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497923100) |
-| Managed Services HR Consultant  - Senior Associate | PwC | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500085829) |
 | Lead People Operations Specialist | MCG Health | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=8e329c85d6485d5a) |
 | Principal Product Manager - Technical, A to Z HR Experience and Tooling | Amazon.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=d5302948951c8204) |
 | Human Resources Generalist | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4499778136) |
