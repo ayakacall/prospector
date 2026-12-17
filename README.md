@@ -29,21 +29,11 @@ Jobs posted in the last 24 hours matching search criteria.
 |-------|---------|----------|------|
 | Business Development Representative, Japan | GitLab Inc | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=41cad51ee0655371) |
 
-### HR Jobs (Olympia, WA area) (11 results)
+### HR Jobs (Olympia, WA area) (1 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Human Resources/ Training Manager | Life Force Services, Inc. | Lakewood, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=cedb4581e105a22e) |
-| HR Partner, Stores G&A | Amazon.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=61b74737d4572278) |
-| Crowne Plaza Seattle - Director Human Resources | Aimbridge Hospitality | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=95e48cbf665cf852) |
-| HR Operations & Technology Lead | Columbia Distributing Company | Kent, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f9386a930f5116bf) |
-| Office Manager – HR, Payroll & Bookkeeping | ClearNet Communications | Renton, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=922e3498e8ed2030) |
-| Crowne Plaza Seattle - Director Human Resources | Aimbridge Hospitality | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503079209) |
-| Senior HR Analyst, Employee Relations | Seattle Housing Authority | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501124016) |
-| HR Generalist Investigations | Securitas Security Services USA, Inc. | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4491646789) |
-| Staff People Partner, Corporate Functions | Databricks | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4485051405) |
-| Representative, Human Resources | McLane Company, Inc. | Lakewood, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4502107351) |
-| HR Partner, Stores G&A | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503057670) |
+| Academic HR Manager, Visa & Postdoctoral Scholars - School of Medicine, Academic Appointments and Compensation | University Of Washington | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=c4f369610eb3541d) |
 
 ## Last 7 Days
 
@@ -60,7 +50,7 @@ All matching jobs found in the past week.
 | Generative AI Associate Japanese Speaking - Flexible Hours | Innodata | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=819a04a47cbd2761) |
 | Business Development Representative, Japan | GitLab Inc | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=41cad51ee0655371) |
 
-### HR Jobs (Olympia, WA area) (37 results)
+### HR Jobs (Olympia, WA area) (38 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -101,6 +91,7 @@ All matching jobs found in the past week.
 | Senior HR Analyst, Employee Relations | Seattle Housing Authority | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501124016) |
 | Representative, Human Resources | McLane Company, Inc. | Lakewood, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4502107351) |
 | HR Partner, Stores G&A | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503057670) |
+| Academic HR Manager, Visa & Postdoctoral Scholars - School of Medicine, Academic Appointments and Compensation | University Of Washington | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=c4f369610eb3541d) |
 
 <!-- DAILY_REPORT_END -->
 
