@@ -19,15 +19,13 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-17)
+## Daily Job Report (2026-12-18)
 
 Jobs posted in the last 24 hours matching search criteria.
 
-### Japanese Jobs (Remote) (1 results)
+### Japanese Jobs (Remote) (0 results)
 
-| Title | Company | Location | Link |
-|-------|---------|----------|------|
-| Business Development Representative, Japan | GitLab Inc | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=41cad51ee0655371) |
+_No matching jobs found_
 
 ### HR Jobs (Olympia, WA area) (1 results)
 
@@ -50,21 +48,10 @@ All matching jobs found in the past week.
 | Generative AI Associate Japanese Speaking - Flexible Hours | Innodata | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=819a04a47cbd2761) |
 | Business Development Representative, Japan | GitLab Inc | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=41cad51ee0655371) |
 
-### HR Jobs (Olympia, WA area) (38 results)
+### HR Jobs (Olympia, WA area) (27 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Lead People Operations Specialist | MCG Health | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=8e329c85d6485d5a) |
-| Principal Product Manager - Technical, A to Z HR Experience and Tooling | Amazon.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=d5302948951c8204) |
-| Human Resources Generalist | Haystack | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4499778136) |
-| HR Operations Specialist - School of Medicine, Integrated Resources, Staff HR, Rainier Partnership Team | University of Washington | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501048602) |
-| Human Resources Manager | Strive Solutions | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4498338681) |
-| Human Resources Coordinator | RAM Mounts | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4498345117) |
-| Human Resources | Sierra Pacific Company | Aberdeen, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500845191) |
-| Lead People Operations Specialist | MCG Health | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4498351237) |
-| HR Generalist | Alta Forest Products LLC | Chehalis, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4499771347) |
-| Human Resources (HR) Specialist | Robert Half | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500832171) |
-| Principal Product Manager - Technical, A to Z HR Experience and Tooling | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500809752) |
 | Human Resources Data Specialist | Sumner-Bonney Lake School District | Sumner, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=71a477c0953c05b3) |
 | senior project manager, Partner Resources (HR) | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=0700b14f5c865f36) |
 | Human Resources Generalist | HD Supply | Kent, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=6472bcaa6f5d4559) |
