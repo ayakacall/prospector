@@ -27,11 +27,13 @@ Jobs posted in the last 24 hours matching search criteria.
 
 _No matching jobs found_
 
-### HR Jobs (Olympia, WA area) (1 results)
+### HR Jobs (Olympia, WA area) (3 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Academic HR Manager, Visa & Postdoctoral Scholars - School of Medicine, Academic Appointments and Compensation | University Of Washington | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=c4f369610eb3541d) |
+| HR Generalist | Hunt's Services | Fife, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=727421e54a023618) |
+| HR Generalist | Oldcastle APG | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=a1c27a39d551a428) |
+| Human Resources Business Partner - Onsite | Cornerstone Building Brands | Auburn, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=44b5dfa510eba510) |
 
 ## Last 7 Days
 
@@ -48,7 +50,7 @@ All matching jobs found in the past week.
 | Generative AI Associate Japanese Speaking - Flexible Hours | Innodata | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=819a04a47cbd2761) |
 | Business Development Representative, Japan | GitLab Inc | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=41cad51ee0655371) |
 
-### HR Jobs (Olympia, WA area) (27 results)
+### HR Jobs (Olympia, WA area) (30 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -79,6 +81,9 @@ All matching jobs found in the past week.
 | Representative, Human Resources | McLane Company, Inc. | Lakewood, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4502107351) |
 | HR Partner, Stores G&A | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503057670) |
 | Academic HR Manager, Visa & Postdoctoral Scholars - School of Medicine, Academic Appointments and Compensation | University Of Washington | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=c4f369610eb3541d) |
+| HR Generalist | Hunt's Services | Fife, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=727421e54a023618) |
+| HR Generalist | Oldcastle APG | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=a1c27a39d551a428) |
+| Human Resources Business Partner - Onsite | Cornerstone Building Brands | Auburn, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=44b5dfa510eba510) |
 
 <!-- DAILY_REPORT_END -->
 
