@@ -19,13 +19,15 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-18)
+## Daily Job Report (2026-12-19)
 
 Jobs posted in the last 24 hours matching search criteria.
 
-### Japanese Jobs (Remote) (0 results)
+### Japanese Jobs (Remote) (1 results)
 
-_No matching jobs found_
+| Title | Company | Location | Link |
+|-------|---------|----------|------|
+| (Remote) HR Consultant / HR Expert - Japanese | Cinter Career | USA | [Apply](https://www.indeed.com/viewjob?jk=6ad9e250d1ae4dc1) |
 
 ### HR Jobs (Olympia, WA area) (3 results)
 
@@ -39,31 +41,20 @@ _No matching jobs found_
 
 All matching jobs found in the past week.
 
-### Japanese Jobs (Remote) (6 results)
+### Japanese Jobs (Remote) (5 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Payroll Staff Accountant (Japanese/English) - Hybrid/Remote | EOS Accountants LLP | Teaneck, NJ, USA | [Apply](https://www.linkedin.com/jobs/view/4500174971) |
-| Remote Japanese / English Bilingual Administrative Assistant –  BPO (KID) | Activ8 Recruitment & Solutions | New York, NY, USA | [Apply](https://www.linkedin.com/jobs/view/4501521726) |
 | 【日本語バイリンガル】Japanese Bilingual Sr. Recruiter - Remote | Leverages U.S. Inc. | New York City Metropolitan Area | [Apply](https://www.linkedin.com/jobs/view/4502240739) |
 | Android Smartphone Rater - Japanese (Remote) | Blueberry | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=14590c9f72e36687) |
 | Generative AI Associate Japanese Speaking - Flexible Hours | Innodata | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=819a04a47cbd2761) |
 | Business Development Representative, Japan | GitLab Inc | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=41cad51ee0655371) |
+| (Remote) HR Consultant / HR Expert - Japanese | Cinter Career | USA | [Apply](https://www.indeed.com/viewjob?jk=6ad9e250d1ae4dc1) |
 
-### HR Jobs (Olympia, WA area) (30 results)
+### HR Jobs (Olympia, WA area) (20 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Human Resources Data Specialist | Sumner-Bonney Lake School District | Sumner, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=71a477c0953c05b3) |
-| senior project manager, Partner Resources (HR) | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=0700b14f5c865f36) |
-| Human Resources Generalist | HD Supply | Kent, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=6472bcaa6f5d4559) |
-| Human Resources Business Partner – Hospitality & Food and Beverage | Onni Group | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=b1c10520abd4232b) |
-| Human Resources Manager | Metric Geo | Boise, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=6a8b64e7500b3fdd) |
-| Human Resources Assistant - Receptionist | Kenworth Truck Co. | Renton, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501549006) |
-| Human Resources Generalist | HD Supply | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501303252) |
-| Human Resources Coordinator | Matrix Finance and Accounting | Mercer Island, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500501551) |
-| Human Resources Coordinator | Akin (formerly Children's Home Society of Washington + Childhaven) | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4499519248) |
-| HR Specialist | Hermanson Company | Kent, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501551512) |
 | HR Consultant | Tradewind Consulting | Gig Harbor, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=7baf784875d969aa) |
 | Human Resource Consultant 3 (with in-training from HRC 1) / Talent Acquisition | Washington State Health Care Authority | Tumwater, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=3e43d0c648795fce) |
 | HR Benefits Specialist | Island Enterprises Inc | Shelton, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f600871d4542dd05) |
