@@ -29,13 +29,20 @@ Jobs posted in the last 24 hours matching search criteria.
 |-------|---------|----------|------|
 | (Remote) HR Consultant / HR Expert - Japanese | Cinter Career | USA | [Apply](https://www.indeed.com/viewjob?jk=6ad9e250d1ae4dc1) |
 
-### HR Jobs (Olympia, WA area) (3 results)
+### HR Jobs (Olympia, WA area) (10 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| HR Generalist | Hunt's Services | Fife, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=727421e54a023618) |
-| HR Generalist | Oldcastle APG | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=a1c27a39d551a428) |
-| Human Resources Business Partner - Onsite | Cornerstone Building Brands | Auburn, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=44b5dfa510eba510) |
+| Sr. Manager, Human Resources | Comcast | Puyallup, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=691dc3947c72f56b) |
+| Human Resources Generalist | Securitas | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=8b87fbb27ec2358d) |
+| Director of Human Resources and Risk Management | City of Tukwila | Tukwila, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503329391) |
+| Director of Human Resources and Risk Management | City of Tukwila | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504322039) |
+| West Regional Manager, HR Business Partner (On-site SEA or PHX) | Swissport | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4495355082) |
+| Mkt VP Human Resources-NW | CommonSpirit Health | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4502952712) |
+| VP of Human Resources | YMCA of Greater Seattle | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504191201) |
+| HR & Talent Manager | Columbia Safety Services | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4502984395) |
+| Human Resources Generalist | Securitas Security Services USA, Inc. | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4502538572) |
+| People Operations Associate Generalist | Coinbase | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504161748) |
 
 ## Last 7 Days
 
@@ -51,7 +58,7 @@ All matching jobs found in the past week.
 | Business Development Representative, Japan | GitLab Inc | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=41cad51ee0655371) |
 | (Remote) HR Consultant / HR Expert - Japanese | Cinter Career | USA | [Apply](https://www.indeed.com/viewjob?jk=6ad9e250d1ae4dc1) |
 
-### HR Jobs (Olympia, WA area) (20 results)
+### HR Jobs (Olympia, WA area) (29 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -75,6 +82,15 @@ All matching jobs found in the past week.
 | HR Generalist | Hunt's Services | Fife, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=727421e54a023618) |
 | HR Generalist | Oldcastle APG | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=a1c27a39d551a428) |
 | Human Resources Business Partner - Onsite | Cornerstone Building Brands | Auburn, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=44b5dfa510eba510) |
+| Sr. Manager, Human Resources | Comcast | Puyallup, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=691dc3947c72f56b) |
+| Human Resources Generalist | Securitas | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=8b87fbb27ec2358d) |
+| Director of Human Resources and Risk Management | City of Tukwila | Tukwila, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503329391) |
+| Director of Human Resources and Risk Management | City of Tukwila | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504322039) |
+| Mkt VP Human Resources-NW | CommonSpirit Health | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4502952712) |
+| VP of Human Resources | YMCA of Greater Seattle | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504191201) |
+| HR & Talent Manager | Columbia Safety Services | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4502984395) |
+| Human Resources Generalist | Securitas Security Services USA, Inc. | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4502538572) |
+| People Operations Associate Generalist | Coinbase | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504161748) |
 
 <!-- DAILY_REPORT_END -->
 
