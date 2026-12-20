@@ -19,7 +19,7 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-19)
+## Daily Job Report (2026-12-20)
 
 Jobs posted in the last 24 hours matching search criteria.
 
@@ -27,7 +27,7 @@ Jobs posted in the last 24 hours matching search criteria.
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| (Remote) HR Consultant / HR Expert - Japanese | Cinter Career | USA | [Apply](https://www.indeed.com/viewjob?jk=6ad9e250d1ae4dc1) |
+| Japanese Language Teacher | Universal Education | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=913b3d1111d1866d) |
 
 ### HR Jobs (Olympia, WA area) (10 results)
 
@@ -48,7 +48,7 @@ Jobs posted in the last 24 hours matching search criteria.
 
 All matching jobs found in the past week.
 
-### Japanese Jobs (Remote) (5 results)
+### Japanese Jobs (Remote) (6 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -57,17 +57,12 @@ All matching jobs found in the past week.
 | Generative AI Associate Japanese Speaking - Flexible Hours | Innodata | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=819a04a47cbd2761) |
 | Business Development Representative, Japan | GitLab Inc | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=41cad51ee0655371) |
 | (Remote) HR Consultant / HR Expert - Japanese | Cinter Career | USA | [Apply](https://www.indeed.com/viewjob?jk=6ad9e250d1ae4dc1) |
+| Japanese Language Teacher | Universal Education | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=913b3d1111d1866d) |
 
-### HR Jobs (Olympia, WA area) (29 results)
+### HR Jobs (Olympia, WA area) (23 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| HR Consultant | Tradewind Consulting | Gig Harbor, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=7baf784875d969aa) |
-| Human Resource Consultant 3 (with in-training from HRC 1) / Talent Acquisition | Washington State Health Care Authority | Tumwater, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=3e43d0c648795fce) |
-| HR Benefits Specialist | Island Enterprises Inc | Shelton, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f600871d4542dd05) |
-| Human Resource Consultant 3 (with in-training from HRC 1) / Talent Acquisition | State of Washington | Tumwater, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=ff7a0e17f21069e0) |
-| Head of HR | Tideworks Technology | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501593816) |
-| Human Resources Coordinator | Addison Group | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500522526) |
 | Sr. HR Operations Analyst | Rover.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=2f1cd0a09d157754) |
 | HR Operations & Technology Lead | Columbia Distributing Company | Kent, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f9386a930f5116bf) |
 | Human Resources/ Training Manager | Life Force Services, Inc. | Lakewood, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=cedb4581e105a22e) |
