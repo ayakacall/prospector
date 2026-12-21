@@ -27,14 +27,11 @@ Jobs posted in the last 24 hours matching search criteria.
 
 _No matching jobs found_
 
-### HR Jobs (Olympia, WA area) (4 results)
+### HR Jobs (Olympia, WA area) (1 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Director of Human Resources and Risk Management | City of Tukwila | Tukwila, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=9f2f629d83079f9b) |
-| Director, People Operations | Kivo Health | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503384749) |
-| People Partner, DC Operations | Fluidstack | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4442627616) |
-| People Consulting - HR Technology - Workforce Management - ADP Workforce Software - Senior | EY | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4477335828) |
+| Senior Director of HRBP | Strativ Group | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504573847) |
 
 ## Last 7 Days
 
@@ -51,7 +48,7 @@ All matching jobs found in the past week.
 | (Remote) HR Consultant / HR Expert - Japanese | Cinter Career | USA | [Apply](https://www.indeed.com/viewjob?jk=6ad9e250d1ae4dc1) |
 | Japanese Language Teacher | Universal Education | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=913b3d1111d1866d) |
 
-### HR Jobs (Olympia, WA area) (25 results)
+### HR Jobs (Olympia, WA area) (26 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -80,6 +77,7 @@ All matching jobs found in the past week.
 | People Operations Associate Generalist | Coinbase | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504161748) |
 | Director of Human Resources and Risk Management | City of Tukwila | Tukwila, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=9f2f629d83079f9b) |
 | Director, People Operations | Kivo Health | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503384749) |
+| Senior Director of HRBP | Strativ Group | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504573847) |
 
 <!-- DAILY_REPORT_END -->
 
