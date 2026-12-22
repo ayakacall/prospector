@@ -29,11 +29,20 @@ Jobs posted in the last 24 hours matching search criteria.
 |-------|---------|----------|------|
 | Payroll & Expatriate Compensation Specialist – Japanese | Cinter Career | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c1c9aca0df7312ea) |
 
-### HR Jobs (Olympia, WA area) (1 results)
+### HR Jobs (Olympia, WA area) (10 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
+| HR Systems and Technology Consultant | Port of Seattle | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=fa63d215c43d9118) |
+| Human Resources Coordinator | University Of Washington | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=75a8965cb69a7b69) |
+| Recruiter /HR Generalist | Housing Connector | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4504093719) |
+| Multi-site HR Manager | Parker Hannifin | Enumclaw, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4496577578) |
 | Senior Director of HRBP | Strativ Group | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504573847) |
+| HR & Operations Business Partner | Anker Innovations | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505126617) |
+| People Partner Lead | HealthierHere | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504063522) |
+| Human Resources Coordinator | University of Washington | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504893525) |
+| HR Assessment Trainee - Office of Human Resources Management | GSA | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505104209) |
+| HR Systems and Technology Consultant | Port of Seattle | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505117006) |
 
 ## Last 7 Days
 
@@ -50,7 +59,7 @@ All matching jobs found in the past week.
 | Japanese Language Teacher | Universal Education | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=913b3d1111d1866d) |
 | Payroll & Expatriate Compensation Specialist – Japanese | Cinter Career | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c1c9aca0df7312ea) |
 
-### HR Jobs (Olympia, WA area) (25 results)
+### HR Jobs (Olympia, WA area) (34 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -79,6 +88,15 @@ All matching jobs found in the past week.
 | Director of Human Resources and Risk Management | City of Tukwila | Tukwila, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=9f2f629d83079f9b) |
 | Director, People Operations | Kivo Health | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503384749) |
 | Senior Director of HRBP | Strativ Group | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504573847) |
+| HR Systems and Technology Consultant | Port of Seattle | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=fa63d215c43d9118) |
+| Human Resources Coordinator | University Of Washington | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=75a8965cb69a7b69) |
+| Recruiter /HR Generalist | Housing Connector | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4504093719) |
+| Multi-site HR Manager | Parker Hannifin | Enumclaw, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4496577578) |
+| HR & Operations Business Partner | Anker Innovations | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505126617) |
+| People Partner Lead | HealthierHere | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504063522) |
+| Human Resources Coordinator | University of Washington | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504893525) |
+| HR Assessment Trainee - Office of Human Resources Management | GSA | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505104209) |
+| HR Systems and Technology Consultant | Port of Seattle | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505117006) |
 
 <!-- DAILY_REPORT_END -->
 
