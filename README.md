@@ -19,7 +19,7 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-22)
+## Daily Job Report (2026-12-23)
 
 Jobs posted in the last 24 hours matching search criteria.
 
@@ -27,7 +27,7 @@ Jobs posted in the last 24 hours matching search criteria.
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Payroll & Expatriate Compensation Specialist – Japanese | Cinter Career | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c1c9aca0df7312ea) |
+| Accounting Manager (Both Japanese and English Language Skills) | VISASQ/COLEMAN | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=164e86f1d20a82d2) |
 
 ### HR Jobs (Olympia, WA area) (10 results)
 
@@ -48,22 +48,20 @@ Jobs posted in the last 24 hours matching search criteria.
 
 All matching jobs found in the past week.
 
-### Japanese Jobs (Remote) (6 results)
+### Japanese Jobs (Remote) (5 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Android Smartphone Rater - Japanese (Remote) | Blueberry | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=14590c9f72e36687) |
-| Generative AI Associate Japanese Speaking - Flexible Hours | Innodata | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=819a04a47cbd2761) |
 | Business Development Representative, Japan | GitLab Inc | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=41cad51ee0655371) |
 | (Remote) HR Consultant / HR Expert - Japanese | Cinter Career | USA | [Apply](https://www.indeed.com/viewjob?jk=6ad9e250d1ae4dc1) |
 | Japanese Language Teacher | Universal Education | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=913b3d1111d1866d) |
 | Payroll & Expatriate Compensation Specialist – Japanese | Cinter Career | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c1c9aca0df7312ea) |
+| Accounting Manager (Both Japanese and English Language Skills) | VISASQ/COLEMAN | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=164e86f1d20a82d2) |
 
-### HR Jobs (Olympia, WA area) (34 results)
+### HR Jobs (Olympia, WA area) (33 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| HR Operations & Technology Lead | Columbia Distributing Company | Kent, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f9386a930f5116bf) |
 | Human Resources/ Training Manager | Life Force Services, Inc. | Lakewood, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=cedb4581e105a22e) |
 | HR Partner, Stores G&A | Amazon.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=61b74737d4572278) |
 | Crowne Plaza Seattle - Director Human Resources | Aimbridge Hospitality | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=95e48cbf665cf852) |
