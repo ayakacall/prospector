@@ -29,20 +29,15 @@ Jobs posted in the last 24 hours matching search criteria.
 |-------|---------|----------|------|
 | Accounting Manager (Both Japanese and English Language Skills) | VISASQ/COLEMAN | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=164e86f1d20a82d2) |
 
-### HR Jobs (Olympia, WA area) (10 results)
+### HR Jobs (Olympia, WA area) (5 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| HR Systems and Technology Consultant | Port of Seattle | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=fa63d215c43d9118) |
-| Human Resources Coordinator | University Of Washington | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=75a8965cb69a7b69) |
-| Recruiter /HR Generalist | Housing Connector | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4504093719) |
-| Multi-site HR Manager | Parker Hannifin | Enumclaw, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4496577578) |
-| Senior Director of HRBP | Strativ Group | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504573847) |
-| HR & Operations Business Partner | Anker Innovations | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505126617) |
-| People Partner Lead | HealthierHere | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504063522) |
-| Human Resources Coordinator | University of Washington | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504893525) |
-| HR Assessment Trainee - Office of Human Resources Management | GSA | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505104209) |
-| HR Systems and Technology Consultant | Port of Seattle | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505117006) |
+| Sr HR Business Partner | Axon | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f9dd08d794ac7482) |
+| Academic HR Manager, Department and Faculty Services - School of Medicine, Academic Appointments and Compensation | University Of Washington | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=29b726fb8b066bcd) |
+| Sr HR Business Partner | Axon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505481348) |
+| Academic HR Manager, Department and Faculty Services - School of Medicine, Academic Appointments and Compensation | University of Washington | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505461953) |
+| HR Systems and Technology Consultant (On-Site in WA) | Port of Seattle | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505117006) |
 
 ## Last 7 Days
 
@@ -58,7 +53,7 @@ All matching jobs found in the past week.
 | Payroll & Expatriate Compensation Specialist – Japanese | Cinter Career | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c1c9aca0df7312ea) |
 | Accounting Manager (Both Japanese and English Language Skills) | VISASQ/COLEMAN | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=164e86f1d20a82d2) |
 
-### HR Jobs (Olympia, WA area) (33 results)
+### HR Jobs (Olympia, WA area) (37 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -95,6 +90,10 @@ All matching jobs found in the past week.
 | Human Resources Coordinator | University of Washington | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504893525) |
 | HR Assessment Trainee - Office of Human Resources Management | GSA | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505104209) |
 | HR Systems and Technology Consultant | Port of Seattle | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505117006) |
+| Sr HR Business Partner | Axon | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f9dd08d794ac7482) |
+| Academic HR Manager, Department and Faculty Services - School of Medicine, Academic Appointments and Compensation | University Of Washington | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=29b726fb8b066bcd) |
+| Sr HR Business Partner | Axon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505481348) |
+| Academic HR Manager, Department and Faculty Services - School of Medicine, Academic Appointments and Compensation | University of Washington | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505461953) |
 
 <!-- DAILY_REPORT_END -->
 
