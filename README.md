@@ -19,15 +19,13 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-23)
+## Daily Job Report (2026-12-24)
 
 Jobs posted in the last 24 hours matching search criteria.
 
-### Japanese Jobs (Remote) (1 results)
+### Japanese Jobs (Remote) (0 results)
 
-| Title | Company | Location | Link |
-|-------|---------|----------|------|
-| Accounting Manager (Both Japanese and English Language Skills) | VISASQ/COLEMAN | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=164e86f1d20a82d2) |
+_No matching jobs found_
 
 ### HR Jobs (Olympia, WA area) (5 results)
 
@@ -43,28 +41,19 @@ Jobs posted in the last 24 hours matching search criteria.
 
 All matching jobs found in the past week.
 
-### Japanese Jobs (Remote) (5 results)
+### Japanese Jobs (Remote) (4 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Business Development Representative, Japan | GitLab Inc | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=41cad51ee0655371) |
 | (Remote) HR Consultant / HR Expert - Japanese | Cinter Career | USA | [Apply](https://www.indeed.com/viewjob?jk=6ad9e250d1ae4dc1) |
 | Japanese Language Teacher | Universal Education | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=913b3d1111d1866d) |
 | Payroll & Expatriate Compensation Specialist – Japanese | Cinter Career | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c1c9aca0df7312ea) |
 | Accounting Manager (Both Japanese and English Language Skills) | VISASQ/COLEMAN | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=164e86f1d20a82d2) |
 
-### HR Jobs (Olympia, WA area) (37 results)
+### HR Jobs (Olympia, WA area) (29 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Human Resources/ Training Manager | Life Force Services, Inc. | Lakewood, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=cedb4581e105a22e) |
-| HR Partner, Stores G&A | Amazon.com | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=61b74737d4572278) |
-| Crowne Plaza Seattle - Director Human Resources | Aimbridge Hospitality | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=95e48cbf665cf852) |
-| Office Manager – HR, Payroll & Bookkeeping | ClearNet Communications | Renton, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=922e3498e8ed2030) |
-| Crowne Plaza Seattle - Director Human Resources | Aimbridge Hospitality | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503079209) |
-| Senior HR Analyst, Employee Relations | Seattle Housing Authority | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4501124016) |
-| Representative, Human Resources | McLane Company, Inc. | Lakewood, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4502107351) |
-| HR Partner, Stores G&A | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503057670) |
 | Academic HR Manager, Visa & Postdoctoral Scholars - School of Medicine, Academic Appointments and Compensation | University Of Washington | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=c4f369610eb3541d) |
 | HR Generalist | Hunt's Services | Fife, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=727421e54a023618) |
 | HR Generalist | Oldcastle APG | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=a1c27a39d551a428) |
