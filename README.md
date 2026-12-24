@@ -27,15 +27,16 @@ Jobs posted in the last 24 hours matching search criteria.
 
 _No matching jobs found_
 
-### HR Jobs (Olympia, WA area) (5 results)
+### HR Jobs (Olympia, WA area) (6 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Sr HR Business Partner | Axon | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f9dd08d794ac7482) |
-| Academic HR Manager, Department and Faculty Services - School of Medicine, Academic Appointments and Compensation | University Of Washington | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=29b726fb8b066bcd) |
-| Sr HR Business Partner | Axon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505481348) |
-| Academic HR Manager, Department and Faculty Services - School of Medicine, Academic Appointments and Compensation | University of Washington | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505461953) |
-| HR Systems and Technology Consultant (On-Site in WA) | Port of Seattle | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505117006) |
+| HR Business Partner | Rippling | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497624828) |
+| HR Business Partner - Ops | UNFI | Centralia, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4482705252) |
+| principal, PRO (HR) Process & Technology Transformation | Starbucks | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504988645) |
+| People Partner, Technology | Stripe | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4506105244) |
+| Associate Manager - Dashmart, People Operations | DoorDash | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503820759) |
+| HR Business Partner II, Field | MOBIS Parts America | Sumner, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4506106587) |
 
 ## Last 7 Days
 
@@ -50,11 +51,10 @@ All matching jobs found in the past week.
 | Payroll & Expatriate Compensation Specialist – Japanese | Cinter Career | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c1c9aca0df7312ea) |
 | Accounting Manager (Both Japanese and English Language Skills) | VISASQ/COLEMAN | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=164e86f1d20a82d2) |
 
-### HR Jobs (Olympia, WA area) (29 results)
+### HR Jobs (Olympia, WA area) (32 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Academic HR Manager, Visa & Postdoctoral Scholars - School of Medicine, Academic Appointments and Compensation | University Of Washington | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=c4f369610eb3541d) |
 | HR Generalist | Hunt's Services | Fife, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=727421e54a023618) |
 | HR Generalist | Oldcastle APG | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=a1c27a39d551a428) |
 | Human Resources Business Partner - Onsite | Cornerstone Building Brands | Auburn, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=44b5dfa510eba510) |
@@ -83,6 +83,10 @@ All matching jobs found in the past week.
 | Academic HR Manager, Department and Faculty Services - School of Medicine, Academic Appointments and Compensation | University Of Washington | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=29b726fb8b066bcd) |
 | Sr HR Business Partner | Axon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505481348) |
 | Academic HR Manager, Department and Faculty Services - School of Medicine, Academic Appointments and Compensation | University of Washington | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505461953) |
+| principal, PRO (HR) Process & Technology Transformation | Starbucks | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504988645) |
+| People Partner, Technology | Stripe | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4506105244) |
+| Associate Manager - Dashmart, People Operations | DoorDash | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503820759) |
+| HR Business Partner II, Field | MOBIS Parts America | Sumner, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4506106587) |
 
 <!-- DAILY_REPORT_END -->
 
