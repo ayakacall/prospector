@@ -31,12 +31,12 @@ _No matching jobs found_
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| HR Business Partner | Rippling | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4497624828) |
-| HR Business Partner - Ops | UNFI | Centralia, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4482705252) |
-| principal, PRO (HR) Process & Technology Transformation | Starbucks | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504988645) |
-| People Partner, Technology | Stripe | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4506105244) |
-| Associate Manager - Dashmart, People Operations | DoorDash | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503820759) |
-| HR Business Partner II, Field | MOBIS Parts America | Sumner, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4506106587) |
+| HR Generalist | Lifelong Health For All | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=60fccffb46018180) |
+| principal, PRO (HR) Process & Technology Transformation | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=bb6f9ba9d9ad1332) |
+| People Partner, Immigration | Fluidstack | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4495746958) |
+| Oracle HCM Cloud Core HR Consultant | Deloitte | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4490300384) |
+| Vice President of Human Resources | Dowbuilt | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505214340) |
+| Director of Total Rewards and HR Opperations | Dowbuilt | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505206737) |
 
 ## Last 7 Days
 
@@ -51,13 +51,10 @@ All matching jobs found in the past week.
 | Payroll & Expatriate Compensation Specialist – Japanese | Cinter Career | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c1c9aca0df7312ea) |
 | Accounting Manager (Both Japanese and English Language Skills) | VISASQ/COLEMAN | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=164e86f1d20a82d2) |
 
-### HR Jobs (Olympia, WA area) (32 results)
+### HR Jobs (Olympia, WA area) (34 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| HR Generalist | Hunt's Services | Fife, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=727421e54a023618) |
-| HR Generalist | Oldcastle APG | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=a1c27a39d551a428) |
-| Human Resources Business Partner - Onsite | Cornerstone Building Brands | Auburn, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=44b5dfa510eba510) |
 | Sr. Manager, Human Resources | Comcast | Puyallup, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=691dc3947c72f56b) |
 | Human Resources Generalist | Securitas | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=8b87fbb27ec2358d) |
 | Director of Human Resources and Risk Management | City of Tukwila | Tukwila, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503329391) |
@@ -87,6 +84,11 @@ All matching jobs found in the past week.
 | People Partner, Technology | Stripe | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4506105244) |
 | Associate Manager - Dashmart, People Operations | DoorDash | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503820759) |
 | HR Business Partner II, Field | MOBIS Parts America | Sumner, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4506106587) |
+| HR Generalist | Lifelong Health For All | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=60fccffb46018180) |
+| principal, PRO (HR) Process & Technology Transformation | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=bb6f9ba9d9ad1332) |
+| Oracle HCM Cloud Core HR Consultant | Deloitte | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4490300384) |
+| Vice President of Human Resources | Dowbuilt | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505214340) |
+| Director of Total Rewards and HR Opperations | Dowbuilt | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505206737) |
 
 <!-- DAILY_REPORT_END -->
 
