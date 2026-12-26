@@ -19,7 +19,7 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-25)
+## Daily Job Report (2026-12-26)
 
 Jobs posted in the last 24 hours matching search criteria.
 
@@ -42,28 +42,18 @@ _No matching jobs found_
 
 All matching jobs found in the past week.
 
-### Japanese Jobs (Remote) (4 results)
+### Japanese Jobs (Remote) (3 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| (Remote) HR Consultant / HR Expert - Japanese | Cinter Career | USA | [Apply](https://www.indeed.com/viewjob?jk=6ad9e250d1ae4dc1) |
 | Japanese Language Teacher | Universal Education | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=913b3d1111d1866d) |
 | Payroll & Expatriate Compensation Specialist – Japanese | Cinter Career | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c1c9aca0df7312ea) |
 | Accounting Manager (Both Japanese and English Language Skills) | VISASQ/COLEMAN | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=164e86f1d20a82d2) |
 
-### HR Jobs (Olympia, WA area) (34 results)
+### HR Jobs (Olympia, WA area) (25 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Sr. Manager, Human Resources | Comcast | Puyallup, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=691dc3947c72f56b) |
-| Human Resources Generalist | Securitas | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=8b87fbb27ec2358d) |
-| Director of Human Resources and Risk Management | City of Tukwila | Tukwila, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503329391) |
-| Director of Human Resources and Risk Management | City of Tukwila | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504322039) |
-| Mkt VP Human Resources-NW | CommonSpirit Health | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4502952712) |
-| VP of Human Resources | YMCA of Greater Seattle | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504191201) |
-| HR & Talent Manager | Columbia Safety Services | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4502984395) |
-| Human Resources Generalist | Securitas Security Services USA, Inc. | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4502538572) |
-| People Operations Associate Generalist | Coinbase | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504161748) |
 | Director of Human Resources and Risk Management | City of Tukwila | Tukwila, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=9f2f629d83079f9b) |
 | Director, People Operations | Kivo Health | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503384749) |
 | Senior Director of HRBP | Strativ Group | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504573847) |
