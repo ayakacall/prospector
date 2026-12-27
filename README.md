@@ -27,9 +27,13 @@ Jobs posted in the last 24 hours matching search criteria.
 
 _No matching jobs found_
 
-### HR Jobs (Olympia, WA area) (0 results)
+### HR Jobs (Olympia, WA area) (3 results)
 
-_No matching jobs found_
+| Title | Company | Location | Link |
+|-------|---------|----------|------|
+| Manager, Functional Transformation - ServiceNow HRSD | Deloitte | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4482779971) |
+| Head of People Operations | AIM | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4506609319) |
+| HRIS Manager | Merrill Gardens | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505297529) |
 
 ## Last 7 Days
 
@@ -42,7 +46,7 @@ All matching jobs found in the past week.
 | Payroll & Expatriate Compensation Specialist – Japanese | Cinter Career | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c1c9aca0df7312ea) |
 | Accounting Manager (Both Japanese and English Language Skills) | VISASQ/COLEMAN | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=164e86f1d20a82d2) |
 
-### HR Jobs (Olympia, WA area) (23 results)
+### HR Jobs (Olympia, WA area) (25 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -69,6 +73,8 @@ All matching jobs found in the past week.
 | Oracle HCM Cloud Core HR Consultant | Deloitte | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4490300384) |
 | Vice President of Human Resources | Dowbuilt | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505214340) |
 | Director of Total Rewards and HR Opperations | Dowbuilt | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505206737) |
+| Head of People Operations | AIM | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4506609319) |
+| HRIS Manager | Merrill Gardens | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505297529) |
 
 <!-- DAILY_REPORT_END -->
 
