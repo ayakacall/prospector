@@ -19,7 +19,7 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-26)
+## Daily Job Report (2026-12-27)
 
 Jobs posted in the last 24 hours matching search criteria.
 
@@ -35,20 +35,17 @@ _No matching jobs found_
 
 All matching jobs found in the past week.
 
-### Japanese Jobs (Remote) (3 results)
+### Japanese Jobs (Remote) (2 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Japanese Language Teacher | Universal Education | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=913b3d1111d1866d) |
 | Payroll & Expatriate Compensation Specialist – Japanese | Cinter Career | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c1c9aca0df7312ea) |
 | Accounting Manager (Both Japanese and English Language Skills) | VISASQ/COLEMAN | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=164e86f1d20a82d2) |
 
-### HR Jobs (Olympia, WA area) (25 results)
+### HR Jobs (Olympia, WA area) (23 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Director of Human Resources and Risk Management | City of Tukwila | Tukwila, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=9f2f629d83079f9b) |
-| Director, People Operations | Kivo Health | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503384749) |
 | Senior Director of HRBP | Strativ Group | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504573847) |
 | HR Systems and Technology Consultant | Port of Seattle | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=fa63d215c43d9118) |
 | Human Resources Coordinator | University Of Washington | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=75a8965cb69a7b69) |
