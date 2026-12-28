@@ -29,13 +29,12 @@ Jobs posted in the last 24 hours matching search criteria.
 |-------|---------|----------|------|
 | Partner Manager, Japan | Glean Technologies | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=5a56a980f02321bd) |
 
-### HR Jobs (Olympia, WA area) (3 results)
+### HR Jobs (Olympia, WA area) (2 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Manager, Functional Transformation - ServiceNow HRSD | Deloitte | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4482779971) |
-| Head of People Operations | AIM | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4506609319) |
-| HRIS Manager | Merrill Gardens | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505297529) |
+| Principal HRBP, (HR4HR) PXT | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4455914234) |
+| Senior Manager, HR Cloud Operate | Deloitte | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4475062357) |
 
 ## Last 7 Days
 
