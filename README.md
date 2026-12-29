@@ -19,7 +19,7 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-28)
+## Daily Job Report (2026-12-29)
 
 Jobs posted in the last 24 hours matching search criteria.
 
@@ -27,7 +27,7 @@ Jobs posted in the last 24 hours matching search criteria.
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Partner Manager, Japan | Glean Technologies | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=5a56a980f02321bd) |
+| Offensive Security Consultant, Google Cloud, Mandiant Consulting (Japanese) | Google | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c198bb1e5d5cac9b) |
 
 ### HR Jobs (Olympia, WA area) (2 results)
 
@@ -44,23 +44,14 @@ All matching jobs found in the past week.
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Payroll & Expatriate Compensation Specialist – Japanese | Cinter Career | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c1c9aca0df7312ea) |
 | Accounting Manager (Both Japanese and English Language Skills) | VISASQ/COLEMAN | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=164e86f1d20a82d2) |
 | Partner Manager, Japan | Glean Technologies | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=5a56a980f02321bd) |
+| Offensive Security Consultant, Google Cloud, Mandiant Consulting (Japanese) | Google | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c198bb1e5d5cac9b) |
 
-### HR Jobs (Olympia, WA area) (24 results)
+### HR Jobs (Olympia, WA area) (15 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| HR Systems and Technology Consultant | Port of Seattle | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=fa63d215c43d9118) |
-| Human Resources Coordinator | University Of Washington | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=75a8965cb69a7b69) |
-| Recruiter /HR Generalist | Housing Connector | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4504093719) |
-| Multi-site HR Manager | Parker Hannifin | Enumclaw, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4496577578) |
-| HR & Operations Business Partner | Anker Innovations | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505126617) |
-| People Partner Lead | HealthierHere | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504063522) |
-| Human Resources Coordinator | University of Washington | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504893525) |
-| HR Assessment Trainee - Office of Human Resources Management | GSA | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505104209) |
-| HR Systems and Technology Consultant | Port of Seattle | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505117006) |
 | Sr HR Business Partner | Axon | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=f9dd08d794ac7482) |
 | Academic HR Manager, Department and Faculty Services - School of Medicine, Academic Appointments and Compensation | University Of Washington | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=29b726fb8b066bcd) |
 | Sr HR Business Partner | Axon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505481348) |
