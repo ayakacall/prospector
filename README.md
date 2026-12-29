@@ -29,12 +29,25 @@ Jobs posted in the last 24 hours matching search criteria.
 |-------|---------|----------|------|
 | Offensive Security Consultant, Google Cloud, Mandiant Consulting (Japanese) | Google | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c198bb1e5d5cac9b) |
 
-### HR Jobs (Olympia, WA area) (2 results)
+### HR Jobs (Olympia, WA area) (15 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Principal HRBP, (HR4HR) PXT | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4455914234) |
-| Senior Manager, HR Cloud Operate | Deloitte | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4475062357) |
+| HR Generalist | First Choice Health | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=8d7dd880e181cc01) |
+| Human Resources Coordinator | Snow & Company | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=ffba432448bc9e7d) |
+| People & Culture (HR) Coordinator | Fairmont | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=10eaf30116dea24a) |
+| HR/Payroll Coordinator | Evergreen Healthcare Group | Enumclaw, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=58ac44734f5b5695) |
+| Director of Human Resources and Risk Management | City of Tukwila | Tukwila, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503329391) |
+| HR/Payroll Coordinator | Evergreen Healthcare Group | Enumclaw, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505043890) |
+| Sr. System Analyst  - HR Systems - Seattle, WA (Hybrid) | Nordstrom | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4499460476) |
+| HR Recruiting Coordinator | CFS | Federal Way, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505060445) |
+| Human Resources Operations Manager | International Search Consultants | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4505813404) |
+| HR Generalist | First Choice Health | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505804778) |
+| People & Culture (HR) Coordinator | Fairmont Hotels & Resorts | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4506878281) |
+| HR Generalist | Oldcastle APG | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4502481213) |
+| HR/Payroll Coordinator | Evergreen Healthcare Group | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505043301) |
+| HRIS & Talent Acquisition Systems/Tools Engineer | Axon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4418928577) |
+| Human Resources Information System Analyst | Averro | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505804762) |
 
 ## Last 7 Days
 
@@ -48,7 +61,7 @@ All matching jobs found in the past week.
 | Partner Manager, Japan | Glean Technologies | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=5a56a980f02321bd) |
 | Offensive Security Consultant, Google Cloud, Mandiant Consulting (Japanese) | Google | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c198bb1e5d5cac9b) |
 
-### HR Jobs (Olympia, WA area) (15 results)
+### HR Jobs (Olympia, WA area) (27 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -67,6 +80,18 @@ All matching jobs found in the past week.
 | Director of Total Rewards and HR Opperations | Dowbuilt | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505206737) |
 | Head of People Operations | AIM | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4506609319) |
 | HRIS Manager | Merrill Gardens | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505297529) |
+| HR Generalist | First Choice Health | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=8d7dd880e181cc01) |
+| Human Resources Coordinator | Snow & Company | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=ffba432448bc9e7d) |
+| People & Culture (HR) Coordinator | Fairmont | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=10eaf30116dea24a) |
+| HR/Payroll Coordinator | Evergreen Healthcare Group | Enumclaw, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505043890) |
+| Sr. System Analyst  - HR Systems - Seattle, WA (Hybrid) | Nordstrom | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4499460476) |
+| HR Recruiting Coordinator | CFS | Federal Way, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505060445) |
+| Human Resources Operations Manager | International Search Consultants | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4505813404) |
+| HR Generalist | First Choice Health | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505804778) |
+| People & Culture (HR) Coordinator | Fairmont Hotels & Resorts | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4506878281) |
+| HR Generalist | Oldcastle APG | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4502481213) |
+| HR/Payroll Coordinator | Evergreen Healthcare Group | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505043301) |
+| Human Resources Information System Analyst | Averro | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505804762) |
 
 <!-- DAILY_REPORT_END -->
 
