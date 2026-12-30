@@ -19,7 +19,7 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-29)
+## Daily Job Report (2026-12-30)
 
 Jobs posted in the last 24 hours matching search criteria.
 
@@ -27,7 +27,7 @@ Jobs posted in the last 24 hours matching search criteria.
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Offensive Security Consultant, Google Cloud, Mandiant Consulting (Japanese) | Google | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c198bb1e5d5cac9b) |
+| Carrier Relationship Manager (Japan) | Zenlayer | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=499db153fede8a71) |
 
 ### HR Jobs (Olympia, WA area) (15 results)
 
@@ -57,9 +57,9 @@ All matching jobs found in the past week.
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Accounting Manager (Both Japanese and English Language Skills) | VISASQ/COLEMAN | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=164e86f1d20a82d2) |
 | Partner Manager, Japan | Glean Technologies | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=5a56a980f02321bd) |
 | Offensive Security Consultant, Google Cloud, Mandiant Consulting (Japanese) | Google | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c198bb1e5d5cac9b) |
+| Carrier Relationship Manager (Japan) | Zenlayer | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=499db153fede8a71) |
 
 ### HR Jobs (Olympia, WA area) (27 results)
 
