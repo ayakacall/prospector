@@ -27,22 +27,21 @@ Jobs posted in the last 24 hours matching search criteria.
 
 _No matching jobs found_
 
-### HR Jobs (Olympia, WA area) (12 results)
+### HR Jobs (Olympia, WA area) (11 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| Manager, Human Resources | Great Wolf Lodge | Grand Mound, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=ef2459e5fcecd701) |
-| Human Resources Business Partner | Carlile Transportation | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=7a2149eadac26eb9) |
-| HR Onboarding Coordinator | Proliance Surgeons | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=450732a7a7e1a232) |
-| Human Resources Business Partner | TOTE | Tacoma, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=ac80e29c659f1ea6) |
-| Director of Human Resources | Seattle Housing Authority | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=9601d7d6551506aa) |
-| Human Resources Business Partner – Hospitality & Food and Beverage | Onni Group | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=bc9df584f5c76ac7) |
-| Director of Human Resources | Seattle Housing Authority | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505333845) |
-| HR Operations, Benefits & Payroll Manager | Boys & Girls Clubs of King County | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4506280836) |
-| Manager, Human Resources | Great Wolf Lodge | Grand Mound, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4507322343) |
-| Oracle HCM Cloud Core HR Consultant | Deloitte | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4499858620) |
-| Director of People and Culture (HR) | Middleby Coffee | Renton, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4389840818) |
-| Principal HR Business Partner | F5 | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4499465466) |
+| HR/Payroll Coordinator | Avalon Health Care Group | Federal Way, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=5eea5deec0203087) |
+| Human Resources Training & Development Manager | Port Madison Enterprises | Suquamish, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=378687ea05f1e06c) |
+| Sr. Human Resources Business Partner, Infrastructure Supply Chain | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4455797475) |
+| Principal, HR Business Partner, AWS AMER West Data Centers | Amazon Web Services (AWS) | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4462087828) |
+| Principal HRBP, Prime Video, Entertainment PXT | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4492090133) |
+| Principal HRBP, AWS HR | Amazon Web Services (AWS) | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4475850065) |
+| Human Resources | Sierra Pacific Company | Aberdeen, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4507599740) |
+| Senior Director, People Partner- Sales | Cohesity | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500467329) |
+| Director of Human Resources | Seattle Housing Authority | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4506549195) |
+| Human Resources Assistant (Recruitment & Placement) - Office of Human Resources Management | GSA | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4507523669) |
+| Senior HR Advisor | Clyde & Co | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4491199630) |
 
 ## Last 7 Days
 
@@ -56,14 +55,10 @@ All matching jobs found in the past week.
 | Offensive Security Consultant, Google Cloud, Mandiant Consulting (Japanese) | Google | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c198bb1e5d5cac9b) |
 | Carrier Relationship Manager (Japan) | Zenlayer | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=499db153fede8a71) |
 
-### HR Jobs (Olympia, WA area) (34 results)
+### HR Jobs (Olympia, WA area) (35 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| principal, PRO (HR) Process & Technology Transformation | Starbucks | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4504988645) |
-| People Partner, Technology | Stripe | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4506105244) |
-| Associate Manager - Dashmart, People Operations | DoorDash | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4503820759) |
-| HR Business Partner II, Field | MOBIS Parts America | Sumner, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4506106587) |
 | HR Generalist | Lifelong Health For All | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=60fccffb46018180) |
 | principal, PRO (HR) Process & Technology Transformation | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=bb6f9ba9d9ad1332) |
 | Oracle HCM Cloud Core HR Consultant | Deloitte | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4490300384) |
@@ -94,6 +89,11 @@ All matching jobs found in the past week.
 | Manager, Human Resources | Great Wolf Lodge | Grand Mound, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4507322343) |
 | Oracle HCM Cloud Core HR Consultant | Deloitte | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4499858620) |
 | Principal HR Business Partner | F5 | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4499465466) |
+| HR/Payroll Coordinator | Avalon Health Care Group | Federal Way, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=5eea5deec0203087) |
+| Human Resources Training & Development Manager | Port Madison Enterprises | Suquamish, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=378687ea05f1e06c) |
+| Human Resources | Sierra Pacific Company | Aberdeen, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4507599740) |
+| Director of Human Resources | Seattle Housing Authority | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4506549195) |
+| Human Resources Assistant (Recruitment & Placement) - Office of Human Resources Management | GSA | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4507523669) |
 
 <!-- DAILY_REPORT_END -->
 
