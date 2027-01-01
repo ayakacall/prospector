@@ -19,13 +19,16 @@ Automated job hunting at scale, powered by GitHub Actions.
 All tools run as GitHub Actions workflows on schedule or manual trigger.
 
 <!-- DAILY_REPORT_START -->
-## Daily Job Report (2026-12-31)
+## Daily Job Report (2027-01-01)
 
 Jobs posted in the last 24 hours matching search criteria.
 
-### Japanese Jobs (Remote) (0 results)
+### Japanese Jobs (Remote) (2 results)
 
-_No matching jobs found_
+| Title | Company | Location | Link |
+|-------|---------|----------|------|
+| Japanese/English Bilingual IT Project Manager (Infrastructure experience required.) | NSD International | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=63b07af7d38ef1ae) |
+| Audit Senior Accountant - Japanese/English - Hybrid/Remote | EOS Accountants LLP | Torrance, CA, USA | [Apply](https://www.linkedin.com/jobs/view/4491454389) |
 
 ### HR Jobs (Olympia, WA area) (11 results)
 
@@ -47,23 +50,20 @@ _No matching jobs found_
 
 All matching jobs found in the past week.
 
-### Japanese Jobs (Remote) (3 results)
+### Japanese Jobs (Remote) (5 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
 | Partner Manager, Japan | Glean Technologies | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=5a56a980f02321bd) |
 | Offensive Security Consultant, Google Cloud, Mandiant Consulting (Japanese) | Google | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=c198bb1e5d5cac9b) |
 | Carrier Relationship Manager (Japan) | Zenlayer | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=499db153fede8a71) |
+| Japanese/English Bilingual IT Project Manager (Infrastructure experience required.) | NSD International | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=63b07af7d38ef1ae) |
+| Audit Senior Accountant - Japanese/English - Hybrid/Remote | EOS Accountants LLP | Torrance, CA, USA | [Apply](https://www.linkedin.com/jobs/view/4491454389) |
 
-### HR Jobs (Olympia, WA area) (35 results)
+### HR Jobs (Olympia, WA area) (30 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| HR Generalist | Lifelong Health For All | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=60fccffb46018180) |
-| principal, PRO (HR) Process & Technology Transformation | Starbucks | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=bb6f9ba9d9ad1332) |
-| Oracle HCM Cloud Core HR Consultant | Deloitte | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4490300384) |
-| Vice President of Human Resources | Dowbuilt | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505214340) |
-| Director of Total Rewards and HR Opperations | Dowbuilt | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505206737) |
 | Head of People Operations | AIM | Greater Seattle Area | [Apply](https://www.linkedin.com/jobs/view/4506609319) |
 | HRIS Manager | Merrill Gardens | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4505297529) |
 | HR Generalist | First Choice Health | Seattle, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=8d7dd880e181cc01) |
