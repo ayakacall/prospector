@@ -30,21 +30,11 @@ Jobs posted in the last 24 hours matching search criteria.
 | Japanese/English Bilingual IT Project Manager (Infrastructure experience required.) | NSD International | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=63b07af7d38ef1ae) |
 | Audit Senior Accountant - Japanese/English - Hybrid/Remote | EOS Accountants LLP | Torrance, CA, USA | [Apply](https://www.linkedin.com/jobs/view/4491454389) |
 
-### HR Jobs (Olympia, WA area) (11 results)
+### HR Jobs (Olympia, WA area) (1 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
-| HR/Payroll Coordinator | Avalon Health Care Group | Federal Way, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=5eea5deec0203087) |
-| Human Resources Training & Development Manager | Port Madison Enterprises | Suquamish, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=378687ea05f1e06c) |
-| Sr. Human Resources Business Partner, Infrastructure Supply Chain | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4455797475) |
-| Principal, HR Business Partner, AWS AMER West Data Centers | Amazon Web Services (AWS) | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4462087828) |
-| Principal HRBP, Prime Video, Entertainment PXT | Amazon | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4492090133) |
-| Principal HRBP, AWS HR | Amazon Web Services (AWS) | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4475850065) |
-| Human Resources | Sierra Pacific Company | Aberdeen, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4507599740) |
-| Senior Director, People Partner- Sales | Cohesity | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4500467329) |
-| Director of Human Resources | Seattle Housing Authority | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4506549195) |
-| Human Resources Assistant (Recruitment & Placement) - Office of Human Resources Management | GSA | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4507523669) |
-| Senior HR Advisor | Clyde & Co | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4491199630) |
+| Senior Human Resources Specialist - In Person Role | Thurston Mason BH-ASO/OHRS | Lacey, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=bf7f397969c70581) |
 
 ## Last 7 Days
 
@@ -60,7 +50,7 @@ All matching jobs found in the past week.
 | Japanese/English Bilingual IT Project Manager (Infrastructure experience required.) | NSD International | Remote, USA | [Apply](https://www.indeed.com/viewjob?jk=63b07af7d38ef1ae) |
 | Audit Senior Accountant - Japanese/English - Hybrid/Remote | EOS Accountants LLP | Torrance, CA, USA | [Apply](https://www.linkedin.com/jobs/view/4491454389) |
 
-### HR Jobs (Olympia, WA area) (30 results)
+### HR Jobs (Olympia, WA area) (31 results)
 
 | Title | Company | Location | Link |
 |-------|---------|----------|------|
@@ -94,6 +84,7 @@ All matching jobs found in the past week.
 | Human Resources | Sierra Pacific Company | Aberdeen, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4507599740) |
 | Director of Human Resources | Seattle Housing Authority | Seattle, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4506549195) |
 | Human Resources Assistant (Recruitment & Placement) - Office of Human Resources Management | GSA | Tacoma, WA, USA | [Apply](https://www.linkedin.com/jobs/view/4507523669) |
+| Senior Human Resources Specialist - In Person Role | Thurston Mason BH-ASO/OHRS | Lacey, WA, USA | [Apply](https://www.indeed.com/viewjob?jk=bf7f397969c70581) |
 
 <!-- DAILY_REPORT_END -->
 
